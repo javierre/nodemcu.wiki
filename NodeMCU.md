@@ -3,7 +3,7 @@ Datos relativos a NodeMCU 1.0
 - [Datos de NodeMCU](#datos-nodemcu)
 - [NodeMCU pinout](#nodemcu-pinout)
 - [NodeMCU Motor Shield pinout](#nodemcu-motor-shield-pinout)
-- [Códigos de ejemplo](#códigos-de-ejemplo)
+- [Códigos de ejemplo](../)
 
 ### Datos de NodeMCU
 Están basados en el ESP12E, el cual es una variante del ESP8266.

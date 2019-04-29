@@ -62,7 +62,21 @@ Arduino IDE nos dice que no se ha podido subir el código. Puede que <a href="#l
 - ## Error de compilación
 Arduino IDE nos indica que el código que estamos subiendo a la placa tiene errores. Además podrá indicarnos de qué error se trata y dónde se encuentra (normalmente falta algún caracter como ; o } o alguna palabra está mal escrita o no respeta las mayúsculas).
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_compilacion_sp.png" alt="Error puerto" width="700" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_compilacion_sp.png" alt="Error compilación" width="700" ></p>
+<br>
+
+- ## Error de compilación-faltan librerías
+Algunas funciones o sensores necesitan de librerías especiales. Las librerías nos permiten usar dichos sensores (o funciones) sin necesidad de programar todo. Arduino nos va a decir que no la encuentra:
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_library.png" alt="Error librería" width="700" ></p>
+<br>
+Para instalarlas nos vamos a Programa->Incluir Librería->Gestionar Librerías:
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/addlibrary.png" alt="add library" width="700" ></p>
+<br>
+A continuación escribimos nuestra librería en el recuadro, cuando aparezca en el listado hacemos click y le damos a instalar.
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/installing_library.png" alt="Instalar librería" width="700" ></p>
 <br>
 <br><br>
 
