@@ -3,6 +3,7 @@
 - [Cómo usar NODEMCU con Arduino IDE](#cómo-usar-NODEMCU-con-Arduino-IDE)
 - [Blink test](#blink-test)
 - [Posibles errores](#posibles-errores)
+- [Wiki de Placas](Hardware)
 <!-- - [Error de compilación](#error-de-compilación)-->
 
 ### Cómo usar NODEMCU con Arduino IDE
