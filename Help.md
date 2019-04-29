@@ -61,7 +61,7 @@ Arduino IDE nos dice que no se ha podido subir el código. Puede que <a href="#l
 - ## Error de compilación
 Arduino IDE nos indica que el código que estamos subiendo a la placa tiene errores. Además podrá indicarnos de qué error se trata y dónde se encuentra (normalmente falta algún caracter como ; o } o alguna palabra está mal escrita o no respeta las mayúsculas).
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_compilacion_sp.png" alt="Error puerto" width="600" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_compilacion_sp.png" alt="Error puerto" width="700" ></p>
 <br>
 <br><br>
 
