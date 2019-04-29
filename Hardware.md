@@ -1,4 +1,4 @@
 Lista de placas de las que puedes consultar información:
--[Wemos](wemos)
--[NodeMCU](nodemcu)
--[Heltec LoRa](heltec-lora
+-[Wemos](wemos)<br>
+-[NodeMCU](nodemcu)<br>
+-[Heltec LoRa](heltec-lora)<br>
