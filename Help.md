@@ -1,12 +1,69 @@
 ## Índice de algunos problemas con NODEMCU
 
-- ### [Cómo usar NODEMCU con Arduino IDE](#cómo-usar-con-arduino-ide)
--
+- [Cómo usar NODEMCU con Arduino IDE](#cómo-usar-NODEMCU-con-Arduino-IDE)
+- [Blink test](#blink-test)
+- [Posibles errores](#posibles-errores)
 
 
-
-### Cómo usar con Arduino IDE 
-Debemos acudir a nuestro software de programación Arduino IDE y entrar en Archivo->Preferencias. A continuación, en el recuadro de "Aditional Boards Manager URLs" (urls adicionales) copiamos los siguientes enlaces (uno en cada línea):<br>
+### Cómo usar NODEMCU con Arduino IDE
+Debemos acudir a nuestro software de programación Arduino IDE y entrar en Archivo->Preferencias. A continuación, en el recuadro de "Gestor de URLs Adicionales de Tarjetas" copiamos los siguientes enlaces (uno en cada línea):<br>
 * http://arduino.esp8266.com/stable/package_esp8266com_index.json<br>
 * https://dl.espressif.com/dl/package_esp32_index.json<br>
-![](https://raw.githubusercontent.com/wiki/javierre/nodemcu/preferences.png)
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/preferences_sp.png" alt="Preferences" width="600" ></p>
+<br>
+Ahora que Arduino ya sabe dónde buscar las placas que queremos usar, debemos instalar la placa en cuestión, para ello pulsamos en Herramientas->Placa->Gestor de Tarjetas.
+<br><br>
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/boards1_sp.png" alt="Boards" width="600" ></p>
+Ahora buscamos "nodemcu", pinchamos sobre el texto y le damos a instalar (si ya está instalado aparecerá la opción de eliminar, pero no lo elimines!).
+<br>
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/boards2_sp.png" alt="Nodemcu" width="600" ></p>
+<br>
+Ahora ya podemos seleccionar nuestra placa. Para ello pulsamos en Herramientas->Placa->Nodemcu 1.0<br><br>
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/boards_nodemcu.png" alt="Nodemcu" width="600" ></p>
+<br>
+Por último debemos seleccionar el puerto en el que está nuestra placa. Deberá ser <b>/dev/ttyUSB0</b> si estamos trabajando en Guadalinex o Linux. En MAC será <b>/dev/cu.SLAB_USBtoUART</b>.<br><br>
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/port.png" alt="Port" width="600" ></p>
+<br>
+
+## Blink test
+Este código permite que el led interno parpadee. Copialo en tu Arduino IDE y dale a subir a la placa.
+```
+void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);     // Initialize the LED_BUILTIN pin as an output
+}
+
+// the loop function runs over and over again forever
+void loop() {
+  digitalWrite(LED_BUILTIN, LOW);   // Turn the LED on (Note that LOW is the voltage level
+  // but actually the LED is on; this is because
+  // it is active low on the ESP-01)
+  delay(1000);                      // Wait for a second
+  digitalWrite(LED_BUILTIN, HIGH);  // Turn the LED off by making the voltage HIGH
+  delay(2000);                      // Wait for two seconds (to demonstrate the active low LED)
+}
+```
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/subir_sp.png" alt="Subir" width="600" ></p>
+<br>
+
+## Posibles errores
+- Error de puerto: Arduino IDE nos dice que no se ha podido subir el código. Puede que no hayamos puesto correctamente el puerto o que la placa no esté conectada por cable al ordenador
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_puerto_sp.png" alt="Error puerto" width="600" ></p>
+<br>
+
+- Error de compilación: Arduino IDE nos indica que el código que estamos subiendo a la placa tiene errores. Además podrá indicarnos de qué error se trata y dónde se encuentra (normalmente falta algún caracter como ; o } o alguna palabra está mal escrita o no respeta las mayúsculas).
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_compilacion_sp.png" alt="Error puerto" width="600" ></p>
+<br>
+<br><br>
+
+
+
+
+<br>
