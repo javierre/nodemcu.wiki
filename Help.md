@@ -3,7 +3,7 @@
 - [Cómo usar NODEMCU con Arduino IDE](#cómo-usar-NODEMCU-con-Arduino-IDE)
 - [Blink test](#blink-test)
 - [Posibles errores](#posibles-errores)
-
+<!-- - [Error de compilación](#error-de-compilación)-->
 
 ### Cómo usar NODEMCU con Arduino IDE
 Debemos acudir a nuestro software de programación Arduino IDE y entrar en Archivo->Preferencias. A continuación, en el recuadro de "Gestor de URLs Adicionales de Tarjetas" copiamos los siguientes enlaces (uno en cada línea):<br>
@@ -25,7 +25,7 @@ Ahora ya podemos seleccionar nuestra placa. Para ello pulsamos en Herramientas->
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/boards_nodemcu.png" alt="Nodemcu" width="600" ></p>
 <br>
-Por último debemos seleccionar el puerto en el que está nuestra placa. Deberá ser <b>/dev/ttyUSB0</b> si estamos trabajando en Guadalinex o Linux. En MAC será <b>/dev/cu.SLAB_USBtoUART</b>.<br><br>
+<a name="lineports">Por último debemos seleccionar el puerto en el que está nuestra placa</a>. Deberá ser <b>/dev/ttyUSB0</b> si estamos trabajando en Guadalinex o Linux. En MAC será <b>/dev/cu.SLAB_USBtoUART</b>.<br><br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/port.png" alt="Port" width="600" ></p>
 <br>
@@ -52,12 +52,14 @@ void loop() {
 <br>
 
 ## Posibles errores
-- Error de puerto: Arduino IDE nos dice que no se ha podido subir el código. Puede que no hayamos puesto correctamente el puerto o que la placa no esté conectada por cable al ordenador
+- ## Error de puerto
+Arduino IDE nos dice que no se ha podido subir el código. Puede que <a href="#lineports"> no hayamos puesto correctamente el puerto</a> o que la placa no esté conectada por cable al ordenador.
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_puerto_sp.png" alt="Error puerto" width="600" ></p>
 <br>
 
-- Error de compilación: Arduino IDE nos indica que el código que estamos subiendo a la placa tiene errores. Además podrá indicarnos de qué error se trata y dónde se encuentra (normalmente falta algún caracter como ; o } o alguna palabra está mal escrita o no respeta las mayúsculas).
+- ## Error de compilación
+Arduino IDE nos indica que el código que estamos subiendo a la placa tiene errores. Además podrá indicarnos de qué error se trata y dónde se encuentra (normalmente falta algún caracter como ; o } o alguna palabra está mal escrita o no respeta las mayúsculas).
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/error_compilacion_sp.png" alt="Error puerto" width="600" ></p>
 <br>
