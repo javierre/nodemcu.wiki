@@ -7,22 +7,22 @@
 <!-- - [Error de compilación](#error-de-compilación)-->
 
 ### Cómo usar NODEMCU con Arduino IDE
-Debemos acudir a nuestro software de programación Arduino IDE y entrar en Archivo->Preferencias. A continuación, en el recuadro de "Gestor de URLs Adicionales de Tarjetas" copiamos los siguientes enlaces (uno en cada línea):<br>
+1. Debemos acudir a nuestro software de programación Arduino IDE y entrar en Archivo->Preferencias. A continuación, en el recuadro de "Gestor de URLs Adicionales de Tarjetas" copiamos los siguientes enlaces (uno en cada línea):<br>
 * http://arduino.esp8266.com/stable/package_esp8266com_index.json<br>
 * https://dl.espressif.com/dl/package_esp32_index.json<br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/preferences_sp.png" alt="Preferences" width="600" ></p>
 <br>
-Ahora que Arduino ya sabe dónde buscar las placas que queremos usar, debemos instalar la placa en cuestión, para ello pulsamos en Herramientas->Placa->Gestor de Tarjetas.
+2. Ahora que Arduino ya sabe dónde buscar las placas que queremos usar, debemos instalar la placa en cuestión, para ello pulsamos en Herramientas->Placa->Gestor de Tarjetas.
 <br><br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/boards1_sp.png" alt="Boards" width="600" ></p>
-Ahora buscamos "nodemcu", pinchamos sobre el texto y le damos a instalar (si ya está instalado aparecerá la opción de eliminar, pero no lo elimines!).
+3. Ahora buscamos "nodemcu", pinchamos sobre el texto y le damos a instalar (si ya está instalado aparecerá la opción de eliminar, pero no lo elimines!).
 <br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/boards2_sp.png" alt="Nodemcu" width="600" ></p>
 <br>
-Ahora ya podemos seleccionar nuestra placa. Para ello pulsamos en Herramientas->Placa->Nodemcu 1.0<br><br>
+4. Ya podemos seleccionar nuestra placa. Para ello pulsamos en Herramientas->Placa->Nodemcu 1.0<br><br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/boards_nodemcu.png" alt="Nodemcu" width="600" ></p>
 <br>
