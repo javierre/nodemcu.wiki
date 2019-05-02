@@ -7,9 +7,14 @@
 <!-- - [Error de compilación](#error-de-compilación)-->
 
 ### Cómo usar NODEMCU con Arduino IDE
-1. Debemos acudir a nuestro software de programación Arduino IDE y entrar en Archivo->Preferencias. A continuación, en el recuadro de "Gestor de URLs Adicionales de Tarjetas" copiamos los siguientes enlaces (uno en cada línea):<br>
+1. Debemos acudir a nuestro software de programación Arduino IDE y entrar en Archivo->Preferencias. 
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/preferencias.png" alt="Preferences" width="600" ></p>
+<br>
+
+A continuación, en el recuadro de "Gestor de URLs Adicionales de Tarjetas" copiamos los siguientes enlaces (uno en cada línea):<br>
 * http://arduino.esp8266.com/stable/package_esp8266com_index.json<br>
-* https://dl.espressif.com/dl/package_esp32_index.json<br>
+* https://dl.espressif.com/dl/package_esp32_index.json<br><br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/preferences_sp.png" alt="Preferences" width="600" ></p>
 <br>
