@@ -48,9 +48,9 @@ En los conectores para sensores y motores hay que respetar la polaridad de los p
 <br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcupins.jpg" alt="Motor Shield Pins" width="600" ></p><br>
-   * D--> DATOS (D0, D1, ...)<br>
-   * V--> 3V3 (para la alimentación del sensor)<br>
-   * G--> GND (negativo, para la alimentación del sensor)
+   * D--> DATOS (D0, D1, ...). En la imagen es el cable naranja.<br>
+   * V--> 3V3 (para la alimentación del sensor). En la imagen es el rojo.<br>
+   * G--> GND (negativo, para la alimentación del sensor). En la imagen es el marrón.
 <br><br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorshieldpinout.png" alt="Motor Shield Pinout" width="600" ></p><br>
