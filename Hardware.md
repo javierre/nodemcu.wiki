@@ -20,7 +20,7 @@ Sensores y actuadores:<br>
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](ADXL335) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyestudiosbled.png" alt="keyestudiosbled" width="200" > ](keyestudiosbled)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
 <br>
 
-| [Servo SG90](sg90) |[Servo de rotación continua FS90R](fs90r) |[Motor DC](dcmotor) |
+| [Servo SG90](sg90) |[Servo de rotación continua FS90R](fs90r) |[Motor DC (y puentes H)](dcmotor) |
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servosg90.jpg" alt="SG90" width="200" > ](sg90) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90r.jpg" alt="fs90r" width="200" > ](fs90r)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorcontinua.jpg" alt="dcmotor" width="200" > ](dcmotor)|
 
