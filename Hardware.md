@@ -4,10 +4,24 @@ Lista de placas de las que puedes consultar información en esta Wiki:<br>
 -[Heltec LoRa](heltec-lora)<br>
 <br>
 Sensores y actuadores:<br>
--[]DHT11 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11pinout.jpg" alt="DHT11" width="200" ></p><br>
--[]RFID MFRC522<br>
--
+
+| [DHT11](dht11) |[RFID RC522](rfid522) |[RGB WS2811](ws2811) |
+|------------- |------------- |------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11pinout.jpg" alt="DHT11" width="200" > ](dht11) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID RC522" width="200" > ](rfid522) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ws2811.jpg" alt="WS2811" width="200" > ](ws2811) |
+<br>
+
+| [HCSR04](hcsr04) |[Detector YL63](yl63) |[GPS NEO-6M GY-GPS6MV2](GPS6MV2) |
+|------------- |------------- |------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hcsr04.jpg" alt="HCSR04" width="200" > ](hcsr04) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63.JPG" alt="YL63" width="200" > ](yl63) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS6MV2" width="200" > ](GPS6MV2) |
+
+| [Acelerómetro ADXL335](ADXL335) |[]() |
+|------------- |------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](ADXL335) | |
+
+
+  
+
+
 -[]Servo <br>
 -[]Servo de rotación continua <br>
 -[]Puente H L298N <BR>
