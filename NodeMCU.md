@@ -55,5 +55,6 @@ En los conectores para sensores y motores hay que respetar la polaridad de los p
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorshieldpinout.png" alt="Motor Shield Pinout" width="600" ></p><br>
 
+En el Shield vemos un "shortcut", que es para poner un jumper entre los pines VIN y VM si queremos que los motores se alimenten con la misma fuente que la placa. Si no colocamos el jumper entonces lo motores se alimentarán con los conectores azules VM y GND.
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcumsh.jpg" alt="Motor Shield Pinout" width="600" ></p><br>
