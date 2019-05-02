@@ -47,7 +47,7 @@ Al programar podemos usar los pines con los nombres que vemos a continuación, a
 En los conectores para sensores:<br>
 <br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcupins.png" alt="Motor Shield Pins" width="600" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcupins.jpg" alt="Motor Shield Pins" width="600" ></p><br>
    * D--> DATOS (D0, D1, ...)<br>
    * V--> 3V3 (para la alimentación del sensor)<br>
    * G--> GND (negativo, para la alimentación del sensor)
