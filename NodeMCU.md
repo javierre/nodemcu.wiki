@@ -44,7 +44,7 @@ Al programar podemos usar los pines con los nombres que vemos a continuación, a
    |  D10        |       1 // TX0 (Serial console)| 
 
 
-En los conectores para sensores:<br>
+En los conectores para sensores y motores:<br>
 <br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcupins.jpg" alt="Motor Shield Pins" width="600" ></p><br>
