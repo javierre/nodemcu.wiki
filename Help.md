@@ -33,6 +33,10 @@ A continuación, en el recuadro de "Gestor de URLs Adicionales de Tarjetas" copi
 <br>
 <a name="lineports">Por último debemos seleccionar el puerto en el que está nuestra placa</a>. Deberá ser <b>/dev/ttyUSB0</b> si estamos trabajando en Guadalinex o Linux. En MAC será <b>/dev/cu.SLAB_USBtoUART</b>.<br><br>
 <p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ttyusb0.png" alt="Port" width="600" ></p>
+<br>
+<br>
+<p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/port.png" alt="Port" width="600" ></p>
 <br>
 
