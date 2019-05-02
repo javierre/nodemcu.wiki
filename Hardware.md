@@ -1,8 +1,9 @@
 Lista de placas de las que puedes consultar información en esta Wiki:<br>
--[Wemos](wemos)<br>
--[NodeMCU](nodemcu)<br>
--[Heltec LoRa](heltec-lora)<br>
+| [Wemos D1 mini](wemos) |[NodeMCU](nodemcu) |[Heltec LoRa](heltec-lora) |
+|------------- |------------- |------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/wemosd1mini.jpg" alt="Wemos D1 mini" width="200" > ](wemos) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcu.jpg" alt="nodemcu" width="200" > ](nodemcu) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/helteclora.jpg" alt="heltec-lora" width="200" > ](heltec-lora) |
 <br>
+
 Sensores y actuadores:<br>
 
 | [DHT11](dht11) |[RFID RC522](rfid522) |[RGB WS2811](ws2811) |
@@ -25,13 +26,6 @@ Sensores y actuadores:<br>
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servosg90.jpg" alt="SG90" width="200" > ](sg90) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90r.jpg" alt="fs90r" width="200" > ](fs90r)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorcontinua.jpg" alt="dcmotor" width="200" > ](dcmotor)|
 
 
-
-  
-
-
--[]Servo <br>
--[]Servo de rotación continua <br>
--[]Puente H L298N <BR>
 <br>
 Y de Robots:<br>
 -[Robots](robots)<br>
