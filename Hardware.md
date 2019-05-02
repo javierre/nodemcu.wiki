@@ -25,8 +25,11 @@ Sensores y actuadores:<br>
 | [Servo SG90](sg90) |[Servo de rotación continua FS90R](fs90r) |[Motor DC (y puentes H)](dcmotor) |
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servosg90.jpg" alt="SG90" width="200" > ](sg90) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90r.jpg" alt="fs90r" width="200" > ](fs90r)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorcontinua.jpg" alt="dcmotor" width="200" > ](dcmotor)|
+<br>
 
-
+| [LDR Keyes k-018](k-018) |
+|------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyesldr.png" alt="K-018" width="200" > ](k-018) |
 <br>
 Y de Robots:<br>
 
