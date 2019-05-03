@@ -1,4 +1,3 @@
-<br>
 
 # Sensor DHT11, de temperatura y humedad.<br><br>
 <p align="center">
