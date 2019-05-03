@@ -3,20 +3,35 @@
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID 522" width="40%" ></p><br>
 
-<!--
-Este sensor presenta las siguientes características:<br>
 
- | Rango de humedad | Precisión de humedad |
-|------------- |----------- |
-|20-90% RH|±5% RH|
+El lector presenta las siguientes características:<br>
 
- | Rango de temperatura | Precisión de temperatura |
-|------------- |----------- |
-|0-50 °C|±2% °C|
+* Alimentación: 3V
+* Frecuencia: 13.56MHz
+* Distancia máxima: 3cm.
 
-* Alimentación: 3V a 5.5V
+Pines:
 
-[Más datos en este link al datasheet.](http://www.circuitbasics.com/wp-content/uploads/2015/11/DHT11-Datasheet.pdf)-->
+| Señal        | MFRC522       | WeMos D1 mini  | NodeMcu | Genérico      |
+|---------------|:-------------:|:--------------:| :------:|:------------:|
+| 3.3V     | 3.3V           | 3V3        | 3V3 | 3V3   |
+| GND   | GND           | G        | G | G   |
+| RST/Reset     | RST           | D3 [1]         | D3 [1]  | GPIO-0 [1]   |
+| SPI SS        | SDA [3]       | D8 [2]         | D8 [2]  | GPIO-15 [2]  |
+| SPI MOSI      | MOSI          | D7             | D7      | GPIO-13      |
+| SPI MISO      | MISO          | D6             | D6      | GPIO-12      |
+| SPI SCK       | SCK           | D5             | D5      | GPIO-14      |
+
+
+    [1] (1, 2) Configurable, típicamente definido como RST_PIN en el programa.
+    [2] (1, 2) Configurable, típicamente definido como SS_PIN en el programa..
+    [3] SDA puede aparecer como SS en modelos antiguos de MFRC522.
+
+<b>Cabe destacar que los pines MOSI, MISO y SCK no son configurables.</b> Debemos usar los pines MOSI, MISO y SCK definidos en cada placa [(ver aquí para NODEMCU)](../NodeMCU#nodemcu-motor-shield-pinout)
+
+
+
+[Más datos en este link al datasheet.](https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf)
 
 Como con cualquier sensor, debemos conocer el uso de cada uno de sus pines y respetar la polaridad de la alimentación:<br><br>
 <p align="center">
