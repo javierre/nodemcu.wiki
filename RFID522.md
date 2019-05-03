@@ -149,4 +149,4 @@ void printDec(byte *buffer, byte bufferSize) {
 ```
 
 Es posible que el programa nos de un error si no tenemos instalada la librería DHT (aparece en el primer #include del código anterior). Para ello debemos seguir los pasos en [cómo solucionar problemas en la wiki](../wiki/Help#error-de-compilación-faltan-librerías).<br><br>
-[Códigos de ejemplo](../tree/master/sensors/rfid522)<br><br>
+[Códigos de ejemplo](../tree/master/sensors/rfidpinoutnodemcu)<br><br>
