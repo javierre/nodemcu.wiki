@@ -164,5 +164,12 @@ void printDec(byte *buffer, byte bufferSize) {
 }
 ```
 
-Es posible que el programa nos de un error si no tenemos instalada la librería DHT (aparece en el primer #include del código anterior). Para ello debemos seguir los pasos en [cómo solucionar problemas en la wiki](../wiki/Help#error-de-compilación-faltan-librerías).<br><br>
+Es posible que el programa nos de un error si no tenemos instalada la librería MFRC522 (aparece en el segundo #include del código anterior). Para ello debemos seguir los pasos en [cómo solucionar problemas en la wiki](../wiki/Help#error-de-compilación-faltan-librerías).<br>
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/librarymfrc522.png" alt="librarymfrc522" width="700" ></p>
+
+<br>
+
+
 [Códigos de ejemplo](../tree/master/sensors/rfidRC522_reader)<br><br>
