@@ -1,3 +1,6 @@
+<br>
+
+# Sensor DHT11, de temperatura y humedad.<br><br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11pinout.jpg" alt="DHT11" width="40%" ></p><br>
 
