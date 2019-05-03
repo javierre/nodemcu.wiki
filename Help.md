@@ -87,6 +87,12 @@ A continuación escribimos nuestra librería en el recuadro, cuando aparezca en 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/installing_library.png" alt="Instalar librería" width="700" ></p>
 <br>
+Existen librerías, como DHT, que requieren de otras. En este caso habrá que instalar también la librería "Adafruit Unified". ¡Ten cuidado! Al buscarla saldrán varias, es necesario instalar la que se ve en la siguiente imagen:
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/adafruitsensors.png" alt="Adafruit Unified" width="700" ></p>
+
+
+
 <br><br>
 
 
