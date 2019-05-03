@@ -2,13 +2,19 @@
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11pinout.jpg" alt="DHT11" width="40%" ></p><br>
 
 
-Este sensor presenta las siguientes características:
-* Rango de humedad: 20-90% RH
-* Precisión de humedad: ±5% RH
-* Rango de temperatura: 0-50 °C
-* Precisión de temperatura: ±2% °C
-* Alimentación: 3V to 5.5V
+Este sensor presenta las siguientes características:<br>
 
+ | Rango de humedad | Precisión de humedad |
+|------------- |----------- |
+|20-90% RH|±5% RH|
+
+ | Rango de temperatura | Precisión de temperatura |
+|------------- |----------- |
+|0-50 °C|±2% °C|
+
+* Alimentación: 3V a 5.5V
+
+[Más datos en este link al datasheet.](http://www.circuitbasics.com/wp-content/uploads/2015/11/DHT11-Datasheet.pdf)
 
 Como con cualquier sensor, debemos conocer el uso de cada uno de sus pines y respetar la polaridad de la alimentación:<br><br>
 <p align="center">
