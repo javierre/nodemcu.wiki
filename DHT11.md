@@ -18,7 +18,7 @@ Este sensor presenta las siguientes características:<br>
 
 [Más datos en este link al datasheet.](http://www.circuitbasics.com/wp-content/uploads/2015/11/DHT11-Datasheet.pdf)
 
-Como con cualquier sensor, debemos conocer el uso de cada uno de sus pines y respetar la polaridad de la alimentación:<br><br>
+Como con cualquier sensor, debemos conocer el uso de cada uno de sus pines y respetar la polaridad de la alimentación. La señal de datos se puede conectar a cualquier pin de datos (D0, D1, ...):<br><br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11fritzing.png" alt="DHT11" width="" >
 </p>
