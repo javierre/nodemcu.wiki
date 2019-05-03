@@ -14,7 +14,7 @@ Pines:
 
 | Señal        | MFRC522       | WeMos D1 mini  | NodeMcu | Genérico      |
 |---------------|:-------------:|:--------------:| :------:|:------------:|
-| 3.3V     | 3.3V           | 3V3        | 3V3 | 3V3   |
+| 3.3V     | 3.3V           | 3V3        | 3V3 (V)| 3V3   |
 | GND   | GND           | G        | G | G   |
 | RST/Reset     | RST           | D3 [1]         | D3 [1]  | GPIO-0 [1]   |
 | SPI SS        | SDA [3]       | D8 [2]         | D8 [2]  | GPIO-15 [2]  |
