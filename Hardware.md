@@ -5,6 +5,11 @@ Lista de placas de las que puedes consultar información en esta Wiki:<br>
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/wemosd1mini.jpg" alt="Wemos D1 mini" width="200" > ](wemos) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcu.jpg" alt="nodemcu" width="200" > ](nodemcu) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/helteclora.jpg" alt="heltec-lora" width="200" > ](heltec-lora) |
 <br>
 
+| [TTGO Camera](ttgocamera) |
+|------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ttgocamera.png" alt="TTGO Camera" width="200" > ](ttgocamera) |
+<br>
+
 Sensores y actuadores:<br>
 
 | [DHT11](dht11) |[RFID RC522](rfid522) |[RGB WS2811](ws2811) |
