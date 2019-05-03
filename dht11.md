@@ -45,5 +45,5 @@ void loop()
 }
 ```
 
-Es posible que el programa nos de un error si no tenemos instalada la librería DHT (aparece en el primer #include del código anterior). Para ello debemos seguir los pasos en [cómo solucionar problemas en la wiki](../wiki/Help#blink-test).<br><br>
+Es posible que el programa nos de un error si no tenemos instalada la librería DHT (aparece en el primer #include del código anterior). Para ello debemos seguir los pasos en [cómo solucionar problemas en la wiki](../wiki/Help#error-de-compilación-faltan-librerías).<br><br>
 [Códigos de ejemplo](../tree/master/sensors/dht11)<br><br>
