@@ -27,7 +27,7 @@ Pines:
     [2] (1, 2) Configurable, típicamente definido como SS_PIN en el programa..
     [3] SDA puede aparecer como SS en modelos antiguos de MFRC522.
 
-<b>Cabe destacar que los pines MOSI, MISO y SCK no son configurables.</b> Debemos usar los pines MOSI, MISO y SCK definidos en cada placa [(ver aquí para NODEMCU)](../NodeMCU#nodemcu-motor-shield-pinout)
+<b>Cabe destacar que los pines MOSI, MISO y SCK no son configurables.</b> Debemos usar los pines MOSI, MISO y SCK definidos en cada placa [(ver aquí para NODEMCU)](../wiki/NodeMCU#nodemcu-motor-shield-pinout)
 
 
 
