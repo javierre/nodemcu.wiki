@@ -17,7 +17,7 @@ Para ver cómo instalarlas puedes consultar [cómo solucionar problemas en la wi
 ###  WS2811:
 
 * Neopixel<p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/neopixel.png" alt="WS2811" width="" >
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/neopixel.png" alt="WS2811" width="700" >
 </p>
 
 
