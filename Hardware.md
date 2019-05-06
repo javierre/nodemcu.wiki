@@ -17,9 +17,9 @@ Sensores y actuadores:<br>
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11pinout.jpg" alt="DHT11" width="200" > ](dht11) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID RC522" width="200" > ](rfid522) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ws2811.jpg" alt="WS2811" width="200" > ](ws2811) |
 <br>
 
-| [HCSR04](hcsr04) |[Detector obstáculos infrarrojo YL63](yl63) |[GPS NEO-6M GY-GPS6MV2](GPS6MV2) |
+| [HCSR04](Sensor-de-distancia-HCSR04) |[Detector obstáculos infrarrojo YL63](Sensor-infrarrojo-de-obstáculos--(YL63)) |[GPS NEO-6M GY-GPS6MV2](GPS6MV2) |
 |------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hcsr04.jpg" alt="HCSR04" width="200" > ](hcsr04) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63.JPG" alt="YL63" width="200" > ](yl63) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS6MV2" width="200" > ](GPS6MV2) |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hcsr04.jpg" alt="HCSR04" width="200" > ](Sensor-de-distancia-HCSR04) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63.JPG" alt="YL63" width="200" > ](Sensor-infrarrojo-de-obstáculos--(YL63)) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS6MV2" width="200" > ](GPS6MV2) |
 <br>
 
 | [Acelerómetro ADXL335](ADXL335) |[Led superlumínico](keyestudiosbled) |[Tacómetro](Tacómetro) |
