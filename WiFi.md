@@ -54,10 +54,10 @@ http://www.esploradores.com/practica-3-station-conexion-con-access-point/#147559
 
     Devuelve el estado de la conexión:
 
-    WL_IDLE_STATUS	= 0	La red WiFi está en proceso de cambio de estado.
-    WL_NO_SSID_AVAIL	= 1	No detecta en nombre de red WiFi configurada (SSID).
-    WL_CONNECTED	= 3	ESP8266 conectado con el punto de acceso.
-    WL_CONNECT_FAILED	= 4	Conexión errónea. Clave incorrecta.
+    WL_IDLE_STATUS	= 0	La red WiFi está en proceso de cambio de estado.<br>
+    WL_NO_SSID_AVAIL	= 1	No detecta en nombre de red WiFi configurada (SSID).<br>
+    WL_CONNECTED	= 3	ESP8266 conectado con el punto de acceso.<br>
+    WL_CONNECT_FAILED	= 4	Conexión errónea. Clave incorrecta.<br>
     WL_DISCONNECTED	= 6	ESP8266 desconectado del punto de acceso.
 
 * <b>WiFi.isConnected();</b>
