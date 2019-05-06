@@ -1,7 +1,8 @@
 
 # Pincipales modos de funcionamiento
 
-- [Access Point (AP)](#Access-Point-(AP))
+- [Access Point (AP)](#access-point-ap)
+- [Modo Cliente o Station](#Modo-Cliente-o-Station)
 
 tree/master/WiFi
 
@@ -48,7 +49,7 @@ Si la respuesta es en código html, podremos visualizarla desde un navegador ent
 [Ver código](../tree/master/WiFi/nodemcu_AP)
 
 
-# Modo Cliente
+# Modo Cliente o Station
 
 http://www.esploradores.com/practica-3-station-conexion-con-access-point/#1475595378871-052bf35c-4bdf
 
