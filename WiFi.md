@@ -1,6 +1,8 @@
 
 # Pincipales modos de funcionamiento
 
+Las placas como Wemos o NodeMCU vienen equipadas con funcionalidades WiFi. A continuación vemos una tabla con sus modos de funcionamiento.
+
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/WiFiModes.png" alt="WiFi Modes" width="" >
 </p>
