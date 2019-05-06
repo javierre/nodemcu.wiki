@@ -117,3 +117,14 @@ Algunas funcionalidades en modo cliente son:
 
 
 # Access Point+Station (WiFi bridge)
+
+En este caso nuestra placa puede conectarse a una red WiFi (como cliente) a la vez que crea la suya propia.
+
+```
+WiFi.mode(WIFI_AP_STA); 
+WiFi.softAP(ssid_AP, password_AP); 
+WiFi.begin(ssid_STA, password_STA);
+```
+
+
+[Ver código](../tree/master/WiFi/nodemcu_AP_STA)
