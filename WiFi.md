@@ -137,4 +137,5 @@ WiFi.begin(ssid_STA, password_STA);// Para conectarse a la WiFi externa
 ```
 
 
+
 [Ver código](../tree/master/WiFi/nodemcu_AP_STA)
