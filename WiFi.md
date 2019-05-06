@@ -35,7 +35,7 @@ server.begin();
 
 ```
 
-Si la respuesta es en código html, podremos visualizarla desde un navegador:
+Si la respuesta es en código html, podremos visualizarla desde un navegador entrando en la IP del servidor (en este código entrando en 192.168.1.1):
 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/WiFiAP.png" alt="WiFiAP" width="700" >
