@@ -53,7 +53,7 @@ Si la respuesta es en código html, podremos visualizarla desde un navegador ent
 
 http://www.esploradores.com/practica-3-station-conexion-con-access-point/#1475595378871-052bf35c-4bdf
 
-Algunas funcionalidades en modo cliente son:
+En este caso la placa se conectará como cliente a una red WiFi externa. algunas funcionalidades en modo cliente son:
 * <b>WiFi.begin(ssid, password);</b>
 
     Establece la WiFi a la que conectarse.
@@ -122,8 +122,8 @@ En este caso nuestra placa puede conectarse a una red WiFi (como cliente) a la v
 
 ```
 WiFi.mode(WIFI_AP_STA); 
-WiFi.softAP(ssid_AP, password_AP); 
-WiFi.begin(ssid_STA, password_STA);
+WiFi.softAP(ssid_AP, password_AP); // Para la red generada por nodemcu
+WiFi.begin(ssid_STA, password_STA);// Para conectarse a la WiFi externa
 ```
 
 
