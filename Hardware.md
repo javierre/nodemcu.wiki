@@ -1,8 +1,8 @@
 Lista de placas de las que puedes consultar información en esta Wiki:<br>
 
-| [Wemos D1 mini](Wemos D1 Mini) |[NodeMCU](nodemcu) |[Heltec LoRa](heltec-lora) |
+| [Wemos D1 mini](Wemos-D1-Mini) |[NodeMCU](nodemcu) |[Heltec LoRa](heltec-lora) |
 |------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/wemosd1mini.jpg" alt="Wemos D1 mini" width="200" > ](Wemos D1 Mini) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcu.jpg" alt="nodemcu" width="200" > ](nodemcu) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/helteclora.jpg" alt="heltec-lora" width="200" > ](heltec-lora) |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/wemosd1mini.jpg" alt="Wemos D1 mini" width="200" > ](Wemos-D1-Mini) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcu.jpg" alt="nodemcu" width="200" > ](nodemcu) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/helteclora.jpg" alt="heltec-lora" width="200" > ](heltec-lora) |
 <br>
 
 | [TTGO Camera](TTGO-Camera) |
