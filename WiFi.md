@@ -6,8 +6,9 @@
 </p>
 
 <br>
-#Access Point (AP)
 
+# Access Point (AP)
+<br>
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/WiFiAP.png" alt="WiFiAP" width="" >
 </p>
