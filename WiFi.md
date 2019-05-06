@@ -29,7 +29,7 @@ WiFiServer server(80);                    //Definimos el puerto de comunicacione
 //IPAddress local_ip(192, 168, 1, 1);                           //Modifica la dirección IP, por defecto es http://192.168.4.1
 ```
 
-Además nuestro servidor WiFi respoderá a las peticiones HTTP iniciando un servidor en un determinado puerto, [como muestra el siguiente código](../tree/master/WiFi/nodemcu_AP). 
+Además nuestro servidor WiFi respoderá a las peticiones HTTP iniciando un servidor en un determinado puerto, [como muestra el siguiente código](../tree/master/WiFi/nodemcu_AP).
 
 ```
 WiFiServer server(80);
@@ -64,7 +64,7 @@ Algunas funcionalidades en modo cliente son:
 
 * <b>WiFi.reconnect();</b>
 
-    Vuelve a conectarse a la WiFi.
+    Vuelve a conectarse a la WiFi (WiFi.setAutoReconnect(true);)
 
 * <b>WiFi.disconnect();</b>
 
