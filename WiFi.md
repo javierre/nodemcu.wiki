@@ -36,18 +36,58 @@ Además nuestro servidor WiFi respoderá a las peticiones http, [como muestra el
 http://www.esploradores.com/practica-3-station-conexion-con-access-point/#1475595378871-052bf35c-4bdf
 * <b>WiFi.begin(ssid, password);</b>
 
-    a
+    Establece la WiFi a la que conectarse.
 
-* WiFi.config(localIP, gateway, subnet);
-* WiFi.reconnect();
-* WiFi.disconnect();
-* WiFi.status();
-* Wifi.isConnected();
-* WiFi.macAddress();
-* WiFi.localIP();
-* WiFi.hostname();  --> Devuelve el nombre del cliente
-* WiFi.hostname("mi nombre");  --> Establece el nombre del cliente
-* WiFi.status(); --> Devuelve el estado de la conexión
-* WiFi.SSID(); --> Devuelve el SSID de la red a la que está conectado
-* WiFi.BSSIDstr(); --> Devuelve la MAC del equipo al que está conectado
-* WiFi.RSSI(); --> Indica la intensidad en dB de la señal
+* <b>WiFi.config(localIP, gateway, subnet);</b>
+
+    Configura la red.
+
+* <b>WiFi.reconnect();</b>
+
+    Vuelve a conectarse a la WiFi.
+
+* <b>WiFi.disconnect();</b>
+
+    Se desconecta de la WiFi.
+
+* <b>WiFi.status();</b>
+
+    Devuelve el estado de la conexión:
+
+    WL_IDLE_STATUS	= 0	La red WiFi está en proceso de cambio de estado.
+    WL_NO_SSID_AVAIL	= 1	No detecta en nombre de red WiFi configurada (SSID).
+    WL_CONNECTED	= 3	ESP8266 conectado con el punto de acceso.
+    WL_CONNECT_FAILED	= 4	Conexión errónea. Clave incorrecta.
+    WL_DISCONNECTED	= 6	ESP8266 desconectado del punto de acceso.
+
+* <b>WiFi.isConnected();</b>
+
+    Booleano que indica si está conectado o no.
+
+* <b>WiFi.macAddress();</b>
+
+    Devuelve la dirección MAC de la placa.
+
+* <b>WiFi.localIP();</b>
+
+    Devuelve la IP del dispositivo.
+
+* <b>WiFi.hostname();</b>
+
+    Devuelve el nombre del cliente.
+
+* <b>WiFi.hostname("mi nombre");</b>
+
+    Establece el nombre del cliente.
+
+* <b>WiFi.SSID();</b>
+
+    Devuelve el SSID de la red a la que está conectado.
+
+* <b>WiFi.BSSIDstr();</b>
+
+    Devuelve la MAC del equipo al que está conectado.
+
+* <b>WiFi.RSSI();</b>
+
+    Indica la intensidad en dB de la señal.
