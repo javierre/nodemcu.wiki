@@ -36,6 +36,8 @@ Además nuestro servidor WiFi respoderá a las peticiones http, [como muestra el
 # Modo Cliente
 
 http://www.esploradores.com/practica-3-station-conexion-con-access-point/#1475595378871-052bf35c-4bdf
+
+Algunas funcionalidades en modo cliente son:
 * <b>WiFi.begin(ssid, password);</b>
 
     Establece la WiFi a la que conectarse.
