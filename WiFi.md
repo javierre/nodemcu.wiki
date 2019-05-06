@@ -1,6 +1,10 @@
 
 # Pincipales modos de funcionamiento
 
+- [Access Point (AP)](Access-Point-(AP))
+
+tree/master/WiFi
+
 Las placas como Wemos o NodeMCU vienen equipadas con funcionalidades WiFi. A continuación vemos una tabla con sus modos de funcionamiento.
 
 <p align="center">
