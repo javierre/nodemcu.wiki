@@ -3,6 +3,7 @@
 
 - [Access Point (AP)](#access-point-ap)
 - [Modo Cliente o Station](#Modo-Cliente-o-Station)
+- [Access Point+Station (WiFi bridge)](#access-point-ap)
 
 tree/master/WiFi
 
@@ -111,3 +112,6 @@ Algunas funcionalidades en modo cliente son:
 * <b>WiFi.RSSI();</b>
 
     Indica la intensidad en dB de la señal.
+
+
+# Access Point+Station (WiFi bridge)
