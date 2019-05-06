@@ -24,7 +24,18 @@ WiFiServer server(80);                    //Definimos el puerto de comunicacione
 //IPAddress local_ip(192, 168, 1, 1);                           //Modifica la dirección IP, por defecto es http://192.168.4.1
 ```
 
-Además nuestro servidor WiFi respoderá a las peticiones http, [como muestra el siguiente código](../tree/master/WiFi/nodemcu_AP). Si la respuesta es en código html, podremos visualizarla desde un navegador:
+Además nuestro servidor WiFi respoderá a las peticiones HTTP iniciando un servidor en un determinado puerto, [como muestra el siguiente código](../tree/master/WiFi/nodemcu_AP). 
+
+```
+WiFiServer server(80);
+.
+.
+.
+server.begin();
+
+```
+
+Si la respuesta es en código html, podremos visualizarla desde un navegador:
 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/WiFiAP.png" alt="WiFiAP" width="700" >
