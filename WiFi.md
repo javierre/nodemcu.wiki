@@ -53,7 +53,15 @@ Si la respuesta es en código html, podremos visualizarla desde un navegador ent
 
 http://www.esploradores.com/practica-3-station-conexion-con-access-point/#1475595378871-052bf35c-4bdf
 
-En este caso la placa se conectará como cliente a una red WiFi externa. algunas funcionalidades en modo cliente son:
+En este caso la placa se conectará como cliente a una red WiFi externa. 
+
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/wifiSTA.png" alt="WiFi Station" width="700" >
+</p>
+
+
+Algunas funcionalidades en modo cliente son:
 * <b>WiFi.begin(ssid, password);</b>
 
     Establece la WiFi a la que conectarse.
@@ -114,6 +122,8 @@ En este caso la placa se conectará como cliente a una red WiFi externa. algunas
 
 
 [Ver código](../tree/master/WiFi/nodemcu_STA)
+
+(El código indica la IP de la placa mediante el monitor serie).
 
 
 # Access Point+Station (WiFi bridge)
