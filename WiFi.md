@@ -4,8 +4,7 @@
 - [Access Point (AP)](#access-point-ap)
 - [Modo Cliente o Station](#Modo-Cliente-o-Station)
 - [Access Point+Station (WiFi bridge)](#access-pointstation-wifi-bridge)
-
-tree/master/WiFi
+- [Códigos WiFi](../tree/master/WiFi)
 
 Las placas como Wemos o NodeMCU vienen equipadas con funcionalidades WiFi. A continuación vemos una tabla con sus modos de funcionamiento.
 
