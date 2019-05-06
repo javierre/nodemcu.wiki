@@ -3,7 +3,7 @@ Datos relativos a NodeMCU 1.0
 - [Datos de NodeMCU](#datos-nodemcu)
 - [NodeMCU pinout](#nodemcu-pinout)
 - [NodeMCU Motor Shield pinout](#nodemcu-motor-shield-pinout)
-- [Códigos WiFi](../tree/master/WiFi/)
+- [Códigos WiFi](WiFi)
 - [Otros códigos de ejemplo](../)
 
 ### Datos de NodeMCU
