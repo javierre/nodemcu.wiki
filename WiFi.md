@@ -5,7 +5,7 @@
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/WiFiModes.png" alt="WiFi Modes" width="" >
 </p>
 
-
+<br>
 #Access Point (AP)
 
 <p align="center">
