@@ -1,7 +1,7 @@
 
 # Pincipales modos de funcionamiento
 
-- [Access Point (AP)](Access-Point-(AP))
+- [Access Point (AP)](#Access-Point-(AP))
 
 tree/master/WiFi
 
