@@ -8,6 +8,7 @@
   * [NodeMCU](./NodeMCU)
   * [RFID522](./RFID522)
   * [Sensor de distancia HCSR04](./Sensor-de-distancia-HCSR04)
+  * [Sensor de distancia SHARP](Sensor-de-distancia-SHARP)
   * [Sensor de temperatura DHT11](./Sensor-de-temperatura-DHT11)
   * [Sensor infrarrojo de obstáculos  (YL63)](./Sensor-infrarrojo-de-obstáculos--(YL63))
   * [TTGO Camera](./TTGO-Camera)
