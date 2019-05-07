@@ -30,7 +30,7 @@ Al programar podemos usar los pines con los nombres que vemos a continuación, a
 
 ### NodeMCU Motor Shield pinout
 
-Es importante saber que NodeMCU tiene sólo un pin analógico (A0) y el resto son digitales. Esto es importante a la hora de conectar algunos sensores como el [sensor de distancia SHARP](Sensor-de-distancia-SHARP). Igualmente, algunos pines tienen funciones especiales y pueden estar reservados para uso exclusivo (las funciones SCK, MISO o MOSI en [RFID522](RFID522) o [OLED](oled96))
+Es importante saber que NodeMCU tiene sólo un pin analógico (A0) y el resto son digitales. Esto es importante a la hora de conectar algunos sensores como el [sensor de distancia SHARP](Sensor-de-distancia-SHARP). Igualmente, algunos pines tienen funciones especiales y pueden estar reservados para uso exclusivo (las funciones SCK, MISO o MOSI en [RFID522](RFID522) o [OLED](OLED-0.96""))
 
 
    |  D (valid for Arduino IDE) | INTERNAL| 
