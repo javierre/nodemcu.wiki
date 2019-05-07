@@ -44,6 +44,6 @@ void loop()
 ```
 
 
-[Ver código](./tree/sensors/sharp)
+[Ver código](../tree/sensors/sharp)
 
 [Más información](http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y0a21yk_e.pdf)
