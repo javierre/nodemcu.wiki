@@ -23,8 +23,8 @@ Pines:
 | SPI SCK       | SCK           | D5             | <b>D5  </b>    | GPIO-14      |
 
 
-    [1] (1, 2) Configurable, típicamente definido como RST_PIN en el programa.
-    [2] (1, 2) Configurable, típicamente definido como SS_PIN en el programa..
+    [1] Configurable, típicamente definido como RST_PIN en el programa.
+    [2] Configurable, típicamente definido como SS_PIN en el programa..
     [3] SDA puede aparecer como SS en modelos antiguos de MFRC522.
 
 <b>Cabe destacar que los pines MOSI, MISO y SCK no son configurables.</b> Debemos usar los pines MOSI, MISO y SCK definidos en cada placa [(ver aquí para NODEMCU)](../wiki/NodeMCU#nodemcu-motor-shield-pinout)
