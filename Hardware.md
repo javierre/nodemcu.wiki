@@ -22,14 +22,14 @@ Sensores y actuadores:<br>
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hcsr04.jpg" alt="HCSR04" width="200" > ](Sensor-de-distancia-HCSR04) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63.JPG" alt="YL63" width="200" > ](Sensor-infrarrojo-de-obstáculos--(YL63)) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharp.jpg" alt="SHARP" width="200" > ](Sensor-de-distancia-SHARP) |
 <br>
 
-| [Acelerómetro ADXL335](ADXL335) |[Led superlumínico](keyestudiosbled) |[Tacómetro](Tacómetro) |
+| [Acelerómetro ADXL335](ADXL335) |[Led superlumínico Keyes](led-superlumínico-keyes) |[Tacómetro](Tacómetro) |
 |------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](ADXL335) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyestudiosbled.png" alt="keyestudiosbled" width="200" > ](keyestudiosbled)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](ADXL335) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyestudiosbled.png" alt="keyestudiosbled" width="200" > ](led-superlumínico-keyes)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
 <br>
 
-| [LDR Keyes k-018](k-018) |[OLED 0.96"](OLED-0.96") |[Sensor barométrico BMP180](bmp180) |
+| [LDR Keyes k-018](LDR-k-018) |[OLED 0.96"](OLED-0.96") |[Sensor barométrico BMP180](bmp180) |
 |------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyesldr.png" alt="K-018" width="200" > ](k-018) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oled.png" alt="OLED 0.96" width="200" > ](OLED-0.96") |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/bmp180.jpg" alt="BMP180" width="200" > ](bmp180) |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyesldr.png" alt="K-018" width="200" > ](LDR-k-018) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oled.png" alt="OLED 0.96" width="200" > ](OLED-0.96") |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/bmp180.jpg" alt="BMP180" width="200" > ](bmp180) |
 <br>
 
 |[GPS NEO-6M GY-GPS6MV2](GPS6MV2) |
