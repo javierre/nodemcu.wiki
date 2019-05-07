@@ -4,6 +4,7 @@
   * [Librerías](./Librerías)
   * [Monitor Serie](./Monitor-Serie)
   * [NodeMCU](./NodeMCU)
+  * [RFID522](./RFID522)
   * [Robots](./Robots)
   * [Sensor de distancia HCSR04](./Sensor-de-distancia-HCSR04)
   * [Sensor de temperatura DHT11](./Sensor-de-temperatura-DHT11)
