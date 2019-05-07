@@ -14,6 +14,11 @@ Para ver cómo instalarlas puedes consultar [cómo solucionar problemas en la wi
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/librarymfrc522.png" alt="librarymfrc522" width="700" ></p>
 <br>
 
+###  SHARP:<BR>
+* SharpIR <p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharplibrary.png" alt="Instalar librería" width="700" ></p>
+<br>
+
 ###  WS2811:
 
 * Neopixel<p align="center">
