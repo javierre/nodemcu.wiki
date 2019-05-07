@@ -1,3 +1,5 @@
+<!--![my Company Logo Alt text](https://somepublicdomain.com/path/to/my/image.png)\n\n%s-->
+
 * [Home](./Home)
 * [Help](./Help)
 * [Librerías](./Librerías)
