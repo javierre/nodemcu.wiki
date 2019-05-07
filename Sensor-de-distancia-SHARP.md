@@ -46,4 +46,10 @@ void loop()
 
 [Ver código](../tree/master/sensors/sharp)
 
+Este sensor requiere de la instalación de la siguiente librería:
+* SharpIR <p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharplibrary.png" alt="Instalar librería" width="700" ></p>
+<br>
+
+
 [Más información](http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y0a21yk_e.pdf)
