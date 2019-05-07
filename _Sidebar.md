@@ -4,6 +4,7 @@
 * [Monitor Serie](./Monitor-Serie)
 * [Hardware](./Hardware)
   * [NodeMCU](./NodeMCU)
+  * [RFID522](./RFID522)
   * [Sensor de distancia HCSR04](./Sensor-de-distancia-HCSR04)
   * [Sensor de temperatura DHT11](./Sensor-de-temperatura-DHT11)
   * [Sensor infrarrojo de obstáculos  (YL63)](./Sensor-infrarrojo-de-obstáculos--(YL63))
