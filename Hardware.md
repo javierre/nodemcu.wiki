@@ -22,9 +22,9 @@ Sensores y actuadores:<br>
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hcsr04.jpg" alt="HCSR04" width="200" > ](Sensor-de-distancia-HCSR04) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63.JPG" alt="YL63" width="200" > ](Sensor-infrarrojo-de-obstáculos--(YL63)) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharp.jpg" alt="SHARP" width="200" > ](Sensor-de-distancia-SHARP) |
 <br>
 
-| [Acelerómetro ADXL335](ADXL335) |[Led superlumínico Keyes](led-superlumínico-keyes) |[Tacómetro](Tacómetro) |
+| [Acelerómetro ADXL335](Acelerómetro-ADXL335) |[Led superlumínico Keyes](led-superlumínico-keyes) |[Tacómetro](Tacómetro) |
 |------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](ADXL335) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyestudiosbled.png" alt="keyestudiosbled" width="200" > ](led-superlumínico-keyes)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](Acelerómetro-ADXL335) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyestudiosbled.png" alt="keyestudiosbled" width="200" > ](led-superlumínico-keyes)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
 <br>
 
 | [LDR Keyes k-018](LDR-k-018) |[OLED 0.96"](OLED-0.96") |[Sensor barométrico BMP180](bmp180) |
