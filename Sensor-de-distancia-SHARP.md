@@ -1,0 +1,1 @@
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharp.jpg" alt="SHARP" width="50%" ></p>
