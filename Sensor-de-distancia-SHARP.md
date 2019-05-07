@@ -5,11 +5,11 @@
 Este sensor óptico tiene un rango de 10-80cm (aunque modelos similares tienen otros rangos).
 
 
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharppinout.png" alt="SHARP Pinout" width="50%" ></p>
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharppinout.png" alt="SHARP Pinout" width="40%" ></p>
 
 Es importante saber que SHARP devuelve la distancia en valores analógicos, <b>por tanto es importante que el pin de datos esté conectado a un pin analógico</b>. En el caso de NodeMCU sólo existe un pin analógico: A0.
 
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharpfritzing.png" alt="SHARP Fritzing" width="50%" ></p>
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharpfritzing.png" alt="SHARP Fritzing" width="70%" ></p>
 
 ```
 /*SHARP GP2Y0A21YK0F IR sensor with Arduino and SharpIR library example code. More info: https://www.makerguides.com */
