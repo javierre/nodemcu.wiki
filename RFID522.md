@@ -14,13 +14,13 @@ Pines:
 
 | Señal        | MFRC522       | WeMos D1 mini  | NodeMcu | Genérico      |
 |---------------|:-------------:|:--------------:| :------:|:------------:|
-| 3.3V     | 3.3V           | 3V3        | 3V3 (V)| 3V3   |
-| GND   | GND           | G        | G | G   |
-| RST/Reset     | RST           | D3 [1]         | D1 [1]  | GPIO-5 [1]   |
-| SPI SS        | SDA [3]       | D8 [2]         | D2 [2]  | GPIO-4 [2]  |
-| SPI MOSI      | MOSI          | D7             | D7      | GPIO-13      |
-| SPI MISO      | MISO          | D6             | D6      | GPIO-12      |
-| SPI SCK       | SCK           | D5             | D5      | GPIO-14      |
+| 3.3V     | 3.3V           | 3V3        | <b>3V3 (V)</b>| 3V3   |
+| GND   | GND           | G        | <b>G </b>| G   |
+| RST/Reset     | RST           | D3 [1]         | <b>D1 [1] </b>  | GPIO-5 [1]   |
+| SPI SS        | SDA [3]       | D8 [2]         | <b>D2 [2]</b>  | GPIO-4 [2]  |
+| SPI MOSI      | MOSI          | D7             | <b>D7  </b>    | GPIO-13      |
+| SPI MISO      | MISO          | D6             | <b>D6 </b>     | GPIO-12      |
+| SPI SCK       | SCK           | D5             | <b>D5  </b>    | GPIO-14      |
 
 
     [1] (1, 2) Configurable, típicamente definido como RST_PIN en el programa.
