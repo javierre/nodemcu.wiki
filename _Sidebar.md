@@ -6,7 +6,7 @@
 * [Monitor Serie](./Monitor-Serie)
 * [Hardware](./Hardware)
   * [NodeMCU](./NodeMCU)
-  * [OLED](./OLED-0.96"")
+  * [OLED](./OLED-0.96")
   * [RFID522](./RFID522)
   * [Sensor de distancia HCSR04](./Sensor-de-distancia-HCSR04)
   * [Sensor de distancia SHARP](Sensor-de-distancia-SHARP)
