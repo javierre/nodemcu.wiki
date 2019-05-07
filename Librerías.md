@@ -14,6 +14,23 @@ Para ver cómo instalarlas puedes consultar [cómo solucionar problemas en la wi
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/librarymfrc522.png" alt="librarymfrc522" width="700" ></p>
 <br>
 
+
+###  OLED:
+
+* Adafruit_GFX <p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oledlibrary.png" alt="Instalar librería" width="700" ></p>
+<br>
+
+* Adafruit_SSD1306 <p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oledlibrary2.png" alt="Instalar librería" width="700" ></p>
+Además, habrá que modificarse el archivo Adafruit_SSD1306.h:
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oledlibrary3.png" alt="Instalar librería" width="700" ></p>
+<br>
+
+
+
+
 ###  SHARP:<BR>
 * SharpIR <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharplibrary.png" alt="Instalar librería" width="700" ></p>
