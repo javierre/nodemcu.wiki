@@ -1,7 +1,7 @@
 # GPS Neo-6M
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS6MV2" width="40%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS6MV2" width="60%" ></p>
 
 Es importante observar que los pines Tx y Rx se conectan cruzados en nuestra placa NodeMCU, es decir, el pin que termine en Tx del GPS será para nuestro NodeMCU el Rx y viceversa.
 
