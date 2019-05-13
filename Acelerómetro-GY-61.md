@@ -43,3 +43,7 @@ void loop() {
 
 }
 ```
+
+[Más información en este link.](https://5.imimg.com/data5/SC/UG/MY-1833510/gy-61-adxl335-3-axis-accelerometer-module.pdf)
+
+[Códigos de ejemplo](../tree/master/sensors/accelerometer)<br><br>
