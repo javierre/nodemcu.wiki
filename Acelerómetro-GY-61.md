@@ -11,6 +11,8 @@ Se trata de un acelerómetro de 3 ejex (X, Y, Z). Con él podemos medir cualquie
 
 El sensor tiene 2 entradas para alimentación y 3 salidas analógicas (para los ejes X, Y, Z), por tanto si usamos una placa como NodeMCU, que sólo tiene una entrada analógica, sólo podremos leer uno de los ejes del acelerómetro.
 
+El rango de medición es +/-3g (g=Gravedad terrestre).
+
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gy-61-wiring.png" alt="GY-61" width="80%" ></p>
 
