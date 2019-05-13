@@ -5,6 +5,7 @@
 * [Librerías](./Librerías)
 * [Monitor Serie](./Monitor-Serie)
 * [Hardware](./Hardware)
+  * [Acelerómetro-GY-61](./Acelerómetro-GY-61)
   * [NodeMCU](./NodeMCU)
   * [OLED](./OLED-0.96")
   * [RFID522](./RFID522)
