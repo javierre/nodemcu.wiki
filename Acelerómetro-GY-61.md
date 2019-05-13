@@ -1,3 +1,45 @@
 # Acelerómetro ADXL335 / GY-61
 
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="60%" >
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="40%" ></p>
+
+Se trata de un acelerómetro de 3 ejex (X, Y, Z). Con él podemos medir cualquier aceleración en estos 3 ejes referidos de forma local respecto del sensor, que lleva en la placa las flechas de dirección X e Y además de un punto saliente para el eje Z. Siempre debemos recordar que con la regla de la mano derecha podemos cerrar la mano en el sentido más corto de X a Y y obtener con el pulgar el sentido del eje Z.
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel_axis.jpg" alt="GY-61" width="40%" ></p>
+
+
+El sensor tiene 2 entradas para alimentación y 3 salidas analógicas (para los ejes X, Y, Z), por tanto si usamos una placa como NodeMCU, que sólo tiene una entrada analógica, sólo podremos leer uno de los ejes del acelerómetro.
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gy-61-wiring.png" alt="GY-61" width="80%" ></p>
+
+Y si comprobamos en Herramientas->Monitor serie, podemos ver la salida al mover el sensor:
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gy-61-monitor.png" alt="GY-61" width="80%" ></p>
+
+
+```
+/* Interface Accelerometer with NodeMCU
+ * By TheCircuit
+ */
+
+const int zPin = A0;    //z-axis of the Accelerometer 
+
+void setup() {
+  // initialize serial communications at 9600 bps:
+  Serial.begin(9600);
+
+}
+
+void loop() {
+  int sensorValue=analogRead(zPin);
+  float zgravity=(float)(sensorValue-483)*9.8/100;
+  delay(100);
+
+  Serial.print("z-axis : ");
+  Serial.println(zgravity);
+
+}
+```
