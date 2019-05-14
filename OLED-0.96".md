@@ -3,7 +3,8 @@
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oled.png" alt="OLED 0.96" width="40%" ></p>
 
-Se trata de una pequeña pantalla de 128×64 pixeles
+Se trata de una pequeña pantalla de 128×64 pixeles. Algunos fabricantes tienen como primer pin Vcc y otros GND, por lo que hay que extremar la precaución a la hora de conectar los pines.
+
 
 <!--La pantalla tiene algunos pines especiales, que obligan a conectarse en pines específicos de NodeMCU (como se menciona en [la sección de pines de NodeMCU](NodeMCU#nodemcu-motor-shield-pinout).
 
