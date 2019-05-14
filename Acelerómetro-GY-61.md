@@ -53,4 +53,4 @@ Con este sensor podemos medir aceleraciones y frenazos (desaceleraciones), pero 
 
 [Más información en este link.](https://5.imimg.com/data5/SC/UG/MY-1833510/gy-61-adxl335-3-axis-accelerometer-module.pdf)
 
-[Códigos de ejemplo](../tree/master/sensors/accelerometer)<br><br>
+[Códigos de ejemplo para leer la aceleración en el eje Z](../tree/master/sensors/accelerometer)<br><br>
