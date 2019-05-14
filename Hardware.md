@@ -9,7 +9,7 @@
 
 | [TTGO Camera](TTGO-Camera) | [ESP8266 Deauther](ESP8266-Deauther) |
 |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ttgocamera.png" alt="TTGO Camera" width="200" > ](TTGO-Camera) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/deauth.png" alt="TTGO Deauther" width="200" > ](ESP8266-Deauther) |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ttgocamera.png" alt="TTGO Camera" width="200" > ](TTGO-Camera) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/deauth1.png" alt="TTGO Deauther" width="200" > ](ESP8266-Deauther) |
 <br>
 
 ### Sensores y actuadores:<br>
