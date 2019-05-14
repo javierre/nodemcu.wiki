@@ -34,9 +34,9 @@
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyesldr.png" alt="K-018" width="200" > ](LDR-k-018) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oled.png" alt="OLED 0.96" width="200" > ](OLED-0.96") |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/bmp180.jpg" alt="BMP180" width="200" > ](bmp180) |
 <br>
 
-|[GPS NEO-6M GY-GPS6MV2](GPS Neo-6M) |
+|[GPS NEO-6M GY-GPS6MV2](GPS-Neo-6M) |
 |------------- |
-| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS6MV2" width="200" > ](GPS Neo-6M) |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS Neo 6M" width="200" >](GPS-Neo-6M) |
 
 
 <br>
