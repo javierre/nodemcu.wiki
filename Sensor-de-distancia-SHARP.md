@@ -12,35 +12,61 @@ Es importante saber que SHARP devuelve la distancia en valores analógicos, <b>p
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharpfritzing.png" alt="SHARP Fritzing" width="80%" ></p>
 
 ```
-/*SHARP GP2Y0A21YK0F IR sensor with Arduino and SharpIR library example code. More info: https://www.makerguides.com */
+/*
+ * getDistance
+ *
+ * Example of using SharpIR library to calculate the distance beetween the sensor and an obstacle
+ *
+ * Created by Giuseppe Masino, 15 June 2016
+ *
+ * -----------------------------------------------------------------------------------
+ *
+ * Things that you need:
+ * - Arduino
+ * - A Sharp IR Sensor
+ *
+ *
+ * The circuit:
+ * - Arduino 5V -> Sensor's pin 1 (Vcc)
+ * - Arduino GND -> Sensor's pin 2 (GND)
+ * - Arduino pin A0 -> Sensor's pin 3 (Output)
+ *
+ *
+ * See the Sharp sensor datasheet for the pin reference, the pin configuration is the same for all models.
+ * There is the datasheet for the model GP2Y0A41SK0F:
+ *
+ * http://www.robotstore.it/open2b/var/product-files/78.pdf
+ *
+ */
 
-//Include the library
+//import the library in the sketch
 #include <SharpIR.h>
-//Define model and input pin
-#define IRPin A0
-#define model 1080
-/*Model :
-GP2Y0A02YK0F --> 20150
-GP2Y0A21YK0F --> 1080
-GP2Y0A710K0F --> 100500
-GP2YA41SK0F --> 430
-*/
-//Setup the sensor object
-SharpIR IR_Sensor_1(IRPin, model);
+
+//MODELS
+
+//GP2YA41SK0F
+//GP2Y0A21YK0F
+//GP2Y0A02YK0F
+
+
+//Create a new instance of the library
+//Call the sensor "sensor"
+//The model of the sensor is "GP2Y0A21YK0F"
+//The sensor output pin is attached to the pin A0
+SharpIR sensor( SharpIR::GP2Y0A21YK0F, A0 );
+
 void setup()
 {
-  //Begin serial communication at a baud rate of 9600
-  Serial.begin(9600);
+  Serial.begin( 9600 ); //Enable the serial comunication
 }
 
 void loop()
 {
-  delay(1000);   
-  int distance_cm = IR_Sensor_1.distance();  // this returns the distance to the object you're measuring
-  Serial.print("Mean distance: ");  // returns it to the serial monitor
-  Serial.print(distance_cm);
-  Serial.println(" cm");
+  int distance = sensor.getDistance(); //Calculate the distance in centimeters and store the value in a variable
+
+  Serial.println( distance ); //Print the value to the serial monitor
 }
+
 ```
 
 
