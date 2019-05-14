@@ -51,6 +51,37 @@ Con este sensor podemos medir aceleraciones y frenazos (desaceleraciones), pero 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accelramp.png" alt="GY-61" width="80%" ></p>
 
+```
+/* Interface Accelerometer with NodeMCU
+ * By TheCircuit
+ */
+
+#include <math.h>
+
+const int zPin = A0;    //z-axis of the Accelerometer 
+const float Pi = 3.14159;
+
+
+void setup() {
+  // initialize serial communications at 9600 bps:
+  Serial.begin(9600);
+
+}
+
+void loop() {
+  int sensorValue=analogRead(zPin);
+  float zgravity=(float)(sensorValue-483)*9.8/100;
+  delay(100);
+
+  Serial.print("z angle : ");
+  double angle = 180*acos(double(zgravity/9.8))/Pi;
+  if(isnan(angle))angle=0;
+  Serial.println(angle);
+}
+```
+
 [Más información en este link.](https://5.imimg.com/data5/SC/UG/MY-1833510/gy-61-adxl335-3-axis-accelerometer-module.pdf)
 
 [Códigos de ejemplo para leer la aceleración en el eje Z](../tree/master/sensors/accelerometer)<br><br>
+
+[Códigos de ejemplo para un inclinómetro entre 0º y 90º](../tree/master/sensors/inclinometro)<br><br>
