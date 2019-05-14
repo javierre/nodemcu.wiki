@@ -43,9 +43,9 @@
 <br>
 <br>
 
-| [Servo SG90](sg90) |[Servo de rotación continua FS90R](fs90r) |[Motor DC (y puentes H)](dcmotor) |
+| [Servo SG90](Servo-SG90) |[Servo de rotación continua FS90R](Servo-de-rotación-continua-FS90R) |[Motor DC (y puentes H)](Motor-DC) |
 |------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servosg90.jpg" alt="SG90" width="200" > ](sg90) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90r.jpg" alt="fs90r" width="200" > ](fs90r)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorcontinua.jpg" alt="dcmotor" width="200" > ](dcmotor)|
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servosg90.jpg" alt="SG90" width="200" > ](Servo-SG90) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90r.jpg" alt="fs90r" width="200" > ](Servo-de-rotación-continua-FS90R)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorcontinua.jpg" alt="dcmotor" width="200" > ](Motor-DC)|
 <br>
 
 Y de Robots:<br>
