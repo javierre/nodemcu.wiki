@@ -6,7 +6,7 @@
 Los servomotores son motores que, normalmente, se mueven en un rango de 180º, permitiendo cierta precisión en el movimiento. Para ello desde nuestra placa indicamos al motor la posición a la que debe moverse mediante el comando <b>servoMotor.write(angulo);</b>. No podemos controlar la velocidad de movimiento. Para indicar en qué pin se encuentra el motor debemos indicarlo mediante <b>servoMotor.attach(pin);</b>.
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servowiring.png" alt="SG90" width="40%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servowiring.png" alt="SG90" width="80%" ></p>
 
 ```
 
