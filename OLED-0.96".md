@@ -5,14 +5,14 @@
 
 Se trata de una pequeña pantalla de 128×64 pixeles
 
-La pantalla tiene algunos pines especiales, que obligan a conectarse en pines específicos de NodeMCU (como se menciona en [la sección de pines de NodeMCU](NodeMCU#nodemcu-motor-shield-pinout).
+<!--La pantalla tiene algunos pines especiales, que obligan a conectarse en pines específicos de NodeMCU (como se menciona en [la sección de pines de NodeMCU](NodeMCU#nodemcu-motor-shield-pinout).
 
 |NodeMCU | OLED |
  | :-------------: |:-------------:| 
 | 3V3 |  VCC|
 | GND |  GND|
 | D3 |  SDA|
-| D5 |  SCL|
+| D5 |  SCL|-->
 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oledfritzing.png" alt="OLED 0.96" width="80%" ></p>
