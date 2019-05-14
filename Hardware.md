@@ -1,4 +1,6 @@
-Lista de placas de las que puedes consultar información en esta Wiki:<br>
+<br>
+
+### Lista de placas de las que puedes consultar información en esta Wiki:<br>
 
 | [Wemos D1 mini](Wemos-D1-Mini) |[NodeMCU](nodemcu) |[Heltec LoRa](heltec-lora) |
 |------------- |------------- |------------- |
@@ -10,7 +12,7 @@ Lista de placas de las que puedes consultar información en esta Wiki:<br>
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ttgocamera.png" alt="TTGO Camera" width="200" > ](TTGO-Camera) |
 <br>
 
-Sensores y actuadores:<br>
+### Sensores y actuadores:<br>
 
 | [DHT11](Sensor-de-temperatura-DHT11) |[RFID RC522](rfid522) |[RGB WS2811](ws2811) |
 |------------- |------------- |------------- |
