@@ -13,6 +13,7 @@
   * [Sensor de distancia SHARP](Sensor-de-distancia-SHARP)
   * [Sensor de temperatura DHT11](./Sensor-de-temperatura-DHT11)
   * [Sensor infrarrojo de obstáculos  (YL63)](./Sensor-infrarrojo-de-obstáculos--(YL63))
+  * [Servo SG90](./Servo-SG90)
   * [TTGO Camera](./TTGO-Camera)
   * [Wemos D1 Mini](./Wemos-D1-Mini)
   * [WS2811](./WS2811)
