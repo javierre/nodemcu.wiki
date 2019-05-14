@@ -19,7 +19,7 @@ El rango de medición es +/-3g (g=Gravedad terrestre).
 Y si comprobamos en Herramientas->Monitor serie, podemos ver la salida al mover el sensor:
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gy-61-monitor.png" alt="GY-61" width="80%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gy-61-monitor.png" alt="GY-61" width="90%" ></p>
 
 
 ```
@@ -45,6 +45,11 @@ void loop() {
 
 }
 ```
+
+Con este sensor podemos medir aceleraciones y frenazos (desaceleraciones), pero sabiendo que la gravedad vale 9.8m/s^2 también podemos medir el ángulo que forma el sensor (o donde esté colocado) respecto del suelo. Así, si el eje Z debería medir 9.8m/s^2 en situación de reposo y en un momento determinado mide 0 será porque el eje Z del sensor se encuentra a 90º con respecto a la normal de la superficie de la Tierra. En general, el ángulo que forma el sensor con el plano terrestre será (en grados) <b>α = arccos(Z_OUT/9.8);</b>.
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accelramp.png" alt="GY-61" width="80%" ></p>
 
 [Más información en este link.](https://5.imimg.com/data5/SC/UG/MY-1833510/gy-61-adxl335-3-axis-accelerometer-module.pdf)
 
