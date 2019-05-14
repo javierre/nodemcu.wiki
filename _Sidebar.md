@@ -14,6 +14,7 @@
   * [Sensor de temperatura DHT11](./Sensor-de-temperatura-DHT11)
   * [Sensor infrarrojo de obstáculos  (YL63)](./Sensor-infrarrojo-de-obstáculos--(YL63))
   * [TTGO Camera](./TTGO-Camera)
+  * [Wemos D1 Mini](./Wemos-D1-Mini)
   * [WS2811](./WS2811)
 * [Robots](./Robots)
 * [WiFi](./WiFi)
