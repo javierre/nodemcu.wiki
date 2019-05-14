@@ -48,6 +48,12 @@
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servosg90.jpg" alt="SG90" width="200" > ](Servo-SG90) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90r.jpg" alt="fs90r" width="200" > ](Servo-de-rotación-continua-FS90R)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorcontinua.jpg" alt="dcmotor" width="200" > ](Motor-DC)|
 <br>
 
+|[Motor Lego NXT](Motor-lego-nxt) |
+|------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/legomotor.jpg" alt="Motor LEGO" width="200" >](Motor-lego-nxt) |
+
+<br>
+
 Y de Robots:<br>
 
 -[Robots](robots)<br>
