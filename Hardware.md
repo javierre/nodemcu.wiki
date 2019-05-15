@@ -29,7 +29,7 @@
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](Acelerómetro-GY-61) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyestudiosbled.png" alt="keyestudiosbled" width="200" > ](led-superlumínico-keyestudio)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
 <br>
 
-| [LDR Keyes k-018](LDR-k-018) |[OLED 0.96"](OLED-0.96") |[Sensor barométrico BMP180](bmp180) |
+| [LDR Keyes K-018](LDR-k-018) |[OLED 0.96"](OLED-0.96") |[Sensor barométrico BMP180](bmp180) |
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyesldr.png" alt="K-018" width="200" > ](LDR-k-018) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oled.png" alt="OLED 0.96" width="200" > ](OLED-0.96") |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/bmp180.jpg" alt="BMP180" width="200" > ](bmp180) |
 <br>
