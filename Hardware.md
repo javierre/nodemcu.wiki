@@ -14,7 +14,7 @@
 
 ### Sensores y actuadores:<br>
 
-| [DHT11](Sensor-de-temperatura-DHT11) |[RFID RC522](rfid522) |[RGB WS2811](ws2811) |
+| [DHT11](Sensor-de-temperatura-DHT11) |[RFID RC522](rfid522) |[Leds RGB WS2811](ws2811) |
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11pinout.jpg" alt="DHT11" width="200" > ](Sensor-de-temperatura-DHT11) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID RC522" width="200" > ](rfid522) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ws2811.jpg" alt="WS2811" width="200" > ](ws2811) |
 <br>
