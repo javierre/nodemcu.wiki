@@ -64,5 +64,8 @@ void loop() {
 
 ```
 
+Hay que tener en cuenta que el sensor emite los ultrasonidos en haz lobular y por tanto puede detectar obstáculos con distinta precisión en distinto ángulo o incluso interferir con otro sensor.
+
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hc-sr04_angle.png" alt="HC angle accuracy" width="100%" >
 
 [Códigos de ejemplo](../tree/master/sensors/hcsr04)
