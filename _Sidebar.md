@@ -15,7 +15,7 @@
   * [LDR Keyes K-018](./LDR-K-018)
   * [Leds RGB WS2811](./WS2811)
   * [Led Superlumínico Keyestudio](./Led-superlumínico-Keyestudio)
-  * [Lidar](./lidar)
+  * [Láser lidar 2D](./láser-lidar-2d)
   * [Motor DC](./Motor-DC)
   * [Motor Lego NXT](./Motor-lego-nxt)
   * [NodeMCU](./NodeMCU)
