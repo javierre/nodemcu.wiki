@@ -14,7 +14,7 @@ El sensor tiene 2 entradas para alimentación y 3 salidas analógicas (para los 
 El rango de medición es +/-3g (g=Gravedad terrestre).
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gy-61-wiring.png" alt="GY-61" width="80%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gy-61-wiring.png" alt="GY-61" width="100%" ></p>
 
 Y si comprobamos en Herramientas->Monitor serie, podemos ver la salida al mover el sensor:
 
