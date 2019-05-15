@@ -37,7 +37,10 @@
 | [Sensor de distancia HCSR04](Sensor-de-distancia-HCSR04) |[Detector obstáculos infrarrojo YL63](Sensor-infrarrojo-de-obstáculos--(YL63)) |[Sensor de distancia SHARP](Sensor-de-distancia-SHARP) |
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hcsr04.jpg" alt="HCSR04" width="200" > ](Sensor-de-distancia-HCSR04) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63.JPG" alt="YL63" width="200" > ](Sensor-infrarrojo-de-obstáculos--(YL63)) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharp.jpg" alt="SHARP" width="200" > ](Sensor-de-distancia-SHARP) |
-<br>
+
+| [Láser Lidar 2D](láser-lidar) |
+|------------- |
+[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lidar.jpg" alt="LIDAR" width="200" > ](láser-lidar) |
 
 ####  * De control:
 
