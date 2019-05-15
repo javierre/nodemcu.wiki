@@ -8,6 +8,7 @@
   * [Acelerómetro-GY-61](./Acelerómetro-GY-61)
   * [Buzzer o zumbador](./Buzzer)
   * [ESP8266 Deauther](./ESP8266-Deauther)
+  * [GPS NEO-6M](./GPS-Neo-6M)
   * [Heltec LoRa](./heltec-lora)
   * [Joystick analógico](./Joystick-analógico)
   * [LDR Keyes K-018](./LDR-K-018)
