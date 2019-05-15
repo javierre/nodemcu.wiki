@@ -10,18 +10,28 @@ Se trata de un Joystick con dos ejes (X e Y) controlados mediante dos potencióm
 Para esta conexión el código sería:
 
 ```
+#define X_axis A0
+#define ButtonP D6
+
 void setup() {
   // put your setup code here, to run once:
   Serial.begin(9600);
+  pinMode(ButtonP, INPUT_PULLUP);
+  pinMode(X_axis, INPUT);
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
-  int value=analogRead(A0);
+  int value=analogRead(X_axis);
   Serial.println(value);
+  
+  if(digitalRead(ButtonP)==LOW) Serial.println("Button Pressed!");
 
 }
 ```
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickmonitor.png" alt="Joystick" width="80%" ></p>
 
 Cuando el Joystick esté en reposo nos dará una lectura cercana a 512, ya que mide entre 0 y 1023 (valores mínimos y máximo del Joystick).
 
