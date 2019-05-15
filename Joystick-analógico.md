@@ -22,6 +22,13 @@ void loop() {
 
 }
 ```
+
+Cuando el Joystick esté en reposo nos dará una lectura cercana a 512, ya que mide entre 0 y 1023 (valores mínimos y máximo del Joystick).
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickcenter.png" alt="Joystick" width="80%" ></p>
+
+
 [Ver código](../tree/master/sensors/analogjoystick)
 
 [Para conectar más entradas analógicas puedes consultar este link.](https://orionrobots.co.uk/2017/05/28/joystick-attached-to-esp8266.html)
