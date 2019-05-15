@@ -14,34 +14,55 @@
 
 ### Sensores y actuadores:<br>
 
-| [DHT11](Sensor-de-temperatura-DHT11) |[RFID RC522](rfid522) |[Leds RGB WS2811](ws2811) |
+####  * De movimiento y posición:
+|[Acelerómetro GY-61](Acelerómetro-GY-61)  | [IMU (Accel., Giro., Magnet.)](imu)| [GPS NEO-6M GY-GPS6MV2](GPS-Neo-6M)  |
 |------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11pinout.jpg" alt="DHT11" width="200" > ](Sensor-de-temperatura-DHT11) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID RC522" width="200" > ](rfid522) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ws2811.jpg" alt="WS2811" width="200" > ](ws2811) |
-<br>
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](Acelerómetro-GY-61) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/imu.jpg" alt="IMU" width="200" >](imu) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS Neo 6M" width="200" >](GPS-Neo-6M) | 
+
+|[Tacómetro](Tacómetro) |
+|------------- |
+| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
+
+
+####  * De temperatura y condiciones climatológicas
+
+| [DHT11](Sensor-de-temperatura-DHT11) | [Sensor barométrico BMP180](bmp180) |[LDR Keyes K-018](LDR-k-018) |
+|------------- |------------- |------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/dht11pinout.jpg" alt="DHT11" width="200" > ](Sensor-de-temperatura-DHT11) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/bmp180.jpg" alt="BMP180" width="200" > ](bmp180) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyesldr.png" alt="K-018" width="200" > ](LDR-k-018) |
+
+
+
+####  * De distancia:
 
 | [Sensor de distancia HCSR04](Sensor-de-distancia-HCSR04) |[Detector obstáculos infrarrojo YL63](Sensor-infrarrojo-de-obstáculos--(YL63)) |[Sensor de distancia SHARP](Sensor-de-distancia-SHARP) |
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hcsr04.jpg" alt="HCSR04" width="200" > ](Sensor-de-distancia-HCSR04) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63.JPG" alt="YL63" width="200" > ](Sensor-infrarrojo-de-obstáculos--(YL63)) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharp.jpg" alt="SHARP" width="200" > ](Sensor-de-distancia-SHARP) |
 <br>
 
-| [Acelerómetro GY-61](Acelerómetro-GY-61) |[Led superlumínico Keyestudio](led-superlumínico-keyestudio) |[Tacómetro](Tacómetro) |
-|------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](Acelerómetro-GY-61) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyestudiosbled.png" alt="keyestudiosbled" width="200" > ](led-superlumínico-keyestudio)| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
-<br>
+####  * De control:
 
-| [LDR Keyes K-018](LDR-k-018) |[OLED 0.96"](OLED-0.96") |[Sensor barométrico BMP180](bmp180) |
-|------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyesldr.png" alt="K-018" width="200" > ](LDR-k-018) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oled.png" alt="OLED 0.96" width="200" > ](OLED-0.96") |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/bmp180.jpg" alt="BMP180" width="200" > ](bmp180) |
-<br>
-
-|[GPS NEO-6M GY-GPS6MV2](GPS-Neo-6M) |[Joystick analógico](Joystick-analógico) |[Buzzer o Zumbador](Buzzer) |
-|------------- |------------- |------------- |
-|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS Neo 6M" width="200" >](GPS-Neo-6M) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickanalogico.jpg" alt="Joystick" width="200" >](Joystick-analógico) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/buzzer.jpg" alt="Buzzer" width="200" >](Buzzer) | 
+|[Joystick analógico](Joystick-analógico) |[RFID RC522](rfid522) |
+|------------- |------------- |
+|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickanalogico.jpg" alt="Joystick" width="200" >](Joystick-analógico) |  [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID RC522" width="200" > ](rfid522) |
 
 
+####  * LEDs:
+
+ |[Leds RGB WS2811](ws2811) |[Led superlumínico Keyestudio](led-superlumínico-keyestudio) |
+|------------- |------------- |
+| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ws2811.jpg" alt="WS2811" width="200" > ](ws2811) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyestudiosbled.png" alt="keyestudiosbled" width="200" > ](led-superlumínico-keyestudio)| 
 <br>
+
+####  * Pantallas y sonido:
+
+| [OLED 0.96"](OLED-0.96") |[Buzzer o Zumbador](Buzzer) |
+|------------- |------------- |
+[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/oled.png" alt="OLED 0.96" width="200" > ](OLED-0.96") | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/buzzer.jpg" alt="Buzzer" width="200" >](Buzzer) | 
 <br>
+
 <br>
+
+####  * Motores:
 
 | [Servo SG90](Servo-SG90) |[Servo de rotación continua FS90R](Servo-de-rotación-continua-FS90R) |[Motor DC (y puentes H)](Motor-DC) |
 |------------- |------------- |------------- |
