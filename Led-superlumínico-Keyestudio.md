@@ -8,7 +8,7 @@
 Con este módulo podemos controlar un led directamente, sin necesidad de conectar ninguna resistencia. Además, si hacemos uso de <b>analogWrite</b> podemos encenderlo con distintas intensidades.
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyeswiring.png" alt="keyestudiosbled" width="80%" >
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/keyeswiring.png" alt="keyestudiosbled" width="100%" >
 </p>
 
 ```
