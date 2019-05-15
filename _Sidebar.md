@@ -9,6 +9,8 @@
   * [ESP8266 Deauther](./ESP8266-Deauther)
   * [Heltec LoRa](./heltec-lora)
   * [Joystick analógico](./Joystick-analógico)
+  * [Leds RGB WS2811](./WS2811)
+  * [Led Superlumínico Keyes](./Led-superlumínico-Keyes)
   * [NodeMCU](./NodeMCU)
   * [OLED](./OLED-0.96")
   * [RFID522](./RFID522)
@@ -19,7 +21,6 @@
   * [Servo SG90](./Servo-SG90)
   * [TTGO Camera](./TTGO-Camera)
   * [Wemos D1 Mini](./Wemos-D1-Mini)
-  * [WS2811](./WS2811)
 * [Robots](./Robots)
 * [WiFi](./WiFi)
 
