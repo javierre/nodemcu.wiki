@@ -10,7 +10,7 @@
   * [Heltec LoRa](./heltec-lora)
   * [Joystick analógico](./Joystick-analógico)
   * [Leds RGB WS2811](./WS2811)
-  * [Led Superlumínico Keyes](./Led-superlumínico-Keyes)
+  * [Led Superlumínico Keyestudio](./Led-superlumínico-Keyestudio)
   * [NodeMCU](./NodeMCU)
   * [OLED](./OLED-0.96")
   * [RFID522](./RFID522)
