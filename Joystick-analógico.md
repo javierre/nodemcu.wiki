@@ -5,7 +5,7 @@
 Se trata de un Joystick con dos ejes (X e Y) controlados mediante dos potenciómetros y un pulsador en el centro del Joystick. El pulsador es digital (on/off) pero el control de los ejes es analógico, por lo que en principio sólo se podría conectar uno de los ejes a NodeMCU, al tener éste sólo una entrada analógica (salvo que añadamos algo de electrónica como aparece al final de esta entrada o incluyamos un multiplexor).
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickwiring.png" alt="Joystick" width="80%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickwiring.png" alt="Joystick" width="100%" ></p>
 
 Para esta conexión el código sería:
 
