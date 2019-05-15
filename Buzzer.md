@@ -1,7 +1,7 @@
 # Buzzer o Zumbador
 
 <p align = "center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/buzzer.jpg" alt="Buzzer" width="70%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/buzzer.jpg" alt="Buzzer" width="50%" ></p>
 
 Con este actuador podemos reproducir tonos.
 
@@ -36,111 +36,154 @@ void loop()
 # Starwars
 
 ```
-#define  c3    7634
-#define  d3    6803
-#define  e3    6061
-#define  f3    5714
-#define  g3    5102
-#define  a3    4545
-#define  b3    4049
-#define  c4    3816    // 261 Hz
-#define  d4    3401    // 294 Hz
-#define  e4    3030    // 329 Hz
-#define  f4    2865    // 349 Hz
-#define  g4    2551    // 392 Hz
-#define  a4    2272    // 440 Hz
-#define  a4s   2146
-#define  b4    2028    // 493 Hz
-#define  c5    1912    // 523 Hz
-#define  d5    1706
-#define  d5s   1608
-#define  e5    1517    // 659 Hz
-#define  f5    1433    // 698 Hz
-#define  g5    1276
-#define  a5    1136
-#define  a5s   1073
-#define  b5    1012
-#define  c6    955
-
-         #define  R     0      // Define a special note, ‘R’, to represent a rest
-
-// Melody 1: Star Wars Imperial March
-
-int melody1[] = {  a4, R,  a4, R,  a4, R,  f4, R, c5, R,  a4, R,  f4, R, c5, R, a4, R,  e5, R,  e5, R,  e5, R,  f5, R, c5, R,  g5, R,  f5, R,  c5, R, a4, R};
-int beats1[]  = {  50, 20, 50, 20, 50, 20, 40, 5, 20, 5,  60, 10, 40, 5, 20, 5, 60, 80, 50, 20, 50, 20, 50, 20, 40, 5, 20, 5,  60, 10, 40, 5,  20, 5, 60, 40};
-
-// Melody 2: Star Wars Theme
-int melody2[] = {  f4,  f4, f4,  a4s,   f5,  d5s,  d5,  c5, a5s, f5, d5s,  d5,  c5, a5s, f5, d5s, d5, d5s,   c5};
-int beats2[]  = {  21,  21, 21,  128,  128,   21,  21,  21, 128, 64,  21,  21,  21, 128, 64,  21, 21,  21, 128 };
-
-int MAX_COUNT = sizeof(melody1) / 2;
-long tempo = 10000;
-int pause = 1000;
-int rest_count = 50;
-int toneM = 0;
-int beat = 0;
-long duration  = 0;
-int potVal = 0;
-int speakerOut = D0;
-int led = 6;
-
-void setup() {
-
-pinMode(speakerOut, OUTPUT);
-
-pinMode(led, OUTPUT);
-Serial.begin(9600);
-
+const int c = 261;
+const int d = 294;
+const int e = 329;
+const int f = 349;
+const int g = 391;
+const int gS = 415;
+const int a = 440;
+const int aS = 455;
+const int b = 466;
+const int cH = 523;
+const int cSH = 554;
+const int dH = 587;
+const int dSH = 622;
+const int eH = 659;
+const int fH = 698;
+const int fSH = 740;
+const int gH = 784;
+const int gSH = 830;
+const int aH = 880;
+ 
+const int buzzerPin = D0;
+const int ledPin1 = 12;
+const int ledPin2 = 13;
+ 
+int counter = 0;
+ 
+void setup()
+{
+  //Setup pin modes
+  pinMode(buzzerPin, OUTPUT);
+  pinMode(ledPin1, OUTPUT);
+  pinMode(ledPin2, OUTPUT);
 }
-
-void loop() {
-
-// Melody1
-for (int i=0; i<MAX_COUNT; i++) {
-toneM = melody1[i];
-beat = beats1[i];
-duration = beat * tempo;
-playTone();
-delayMicroseconds(pause);
+ 
+void loop()
+{
+ 
+  //Play first section
+  firstSection();
+ 
+  //Play second section
+  secondSection();
+ 
+  //Variant 1
+  beep(f, 250);  
+  beep(gS, 500);  
+  beep(f, 350);  
+  beep(a, 125);
+  beep(cH, 500);
+  beep(a, 375);  
+  beep(cH, 125);
+  beep(eH, 650);
+ 
+  delay(500);
+ 
+  //Repeat second section
+  secondSection();
+ 
+  //Variant 2
+  beep(f, 250);  
+  beep(gS, 500);  
+  beep(f, 375);  
+  beep(cH, 125);
+  beep(a, 500);  
+  beep(f, 375);  
+  beep(cH, 125);
+  beep(a, 650);  
+ 
+  delay(650);
 }
-// Melody2
-MAX_COUNT = sizeof(melody2) / 2;
-for (int i = 0; i < MAX_COUNT; i++) {
-toneM = melody2[i];
-beat = beats2[i];
-duration = beat * tempo;
-playTone();
-delayMicroseconds(pause);
+ 
+void beep(int note, int duration)
+{
+  //Play tone on buzzerPin
+  tone(buzzerPin, note, duration);
+ 
+  //Play different LED depending on value of 'counter'
+  if(counter % 2 == 0)
+  {
+    digitalWrite(ledPin1, HIGH);
+    delay(duration);
+    digitalWrite(ledPin1, LOW);
+  }else
+  {
+    digitalWrite(ledPin2, HIGH);
+    delay(duration);
+    digitalWrite(ledPin2, LOW);
+  }
+ 
+  //Stop tone on buzzerPin
+  noTone(buzzerPin);
+ 
+  delay(50);
+ 
+  //Increment counter
+  counter++;
 }
-
+ 
+void firstSection()
+{
+  beep(a, 500);
+  beep(a, 500);    
+  beep(a, 500);
+  beep(f, 350);
+  beep(cH, 150);  
+  beep(a, 500);
+  beep(f, 350);
+  beep(cH, 150);
+  beep(a, 650);
+ 
+  delay(500);
+ 
+  beep(eH, 500);
+  beep(eH, 500);
+  beep(eH, 500);  
+  beep(fH, 350);
+  beep(cH, 150);
+  beep(gS, 500);
+  beep(f, 350);
+  beep(cH, 150);
+  beep(a, 650);
+ 
+  delay(500);
 }
-
-void playTone() {
-
-long elapsed_time = 0;
-if (toneM > 0) {
-
-          digitalWrite(led,HIGH);
-
-while (elapsed_time < duration) {
-digitalWrite(speakerOut,HIGH);
-delayMicroseconds(toneM / 2);
-digitalWrite(speakerOut, LOW);
-delayMicroseconds(toneM / 2);
-elapsed_time += (toneM);
-
-       }
-
-digitalWrite(led,LOW);
-
-}
-else {
-for (int j = 0; j < rest_count; j++) {
-delayMicroseconds(duration);
-}
-
-}
-
+ 
+void secondSection()
+{
+  beep(aH, 500);
+  beep(a, 300);
+  beep(a, 150);
+  beep(aH, 500);
+  beep(gSH, 325);
+  beep(gH, 175);
+  beep(fSH, 125);
+  beep(fH, 125);    
+  beep(fSH, 250);
+ 
+  delay(325);
+ 
+  beep(aS, 250);
+  beep(dSH, 500);
+  beep(dH, 325);  
+  beep(cSH, 175);  
+  beep(cH, 125);  
+  beep(b, 125);  
+  beep(cH, 250);  
+ 
+  delay(350);
 }
 ```
 [Códigos de ejemplo](../tree/master/sensors/buzzer_starwars)
