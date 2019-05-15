@@ -6,6 +6,7 @@
 * [Monitor Serie](./Monitor-Serie)
 * [Hardware](./Hardware)
   * [Acelerómetro-GY-61](./Acelerómetro-GY-61)
+  * [Buzzer o zumbador](./Buzzer)
   * [ESP8266 Deauther](./ESP8266-Deauther)
   * [Heltec LoRa](./heltec-lora)
   * [Joystick analógico](./Joystick-analógico)
