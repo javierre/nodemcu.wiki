@@ -4,12 +4,12 @@
 
 Este sensor es binario, nos detecta si hay obstáculo o no. Para ello se selecciona la distancia de detección mediante un destornillador, girando el potenciómetro que tiene el sensor. Por tanto no se puede determinar esta distancia mediante el código.
 
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/irsensor.jpg" alt="YL63" width="400" >
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/irsensor.jpg" alt="YL63" width="80%" >
 
 Tiene un rango de medición entre 2 y 30cm, pudiéndose alimentar a 3,3V o 5V.
  
 <br>
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63frizting.png" alt="YL63" width="" >
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63frizting.png" alt="YL63" width="100%" >
 </p>
 
 ```
