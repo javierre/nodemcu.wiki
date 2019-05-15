@@ -31,12 +31,13 @@ void loop() {
 ```
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickmonitor.png" alt="Joystick" width="80%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickmonitor.png" alt="Joystick" width="90%" ></p>
+
 
 Cuando el Joystick esté en reposo nos dará una lectura cercana a 512, ya que mide entre 0 y 1023 (valores mínimos y máximo del Joystick).
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickcenter.png" alt="Joystick" width="80%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickcenter.png" alt="Joystick" width="90%" ></p>
 
 
 [Ver código](../tree/master/sensors/analogjoystick)
