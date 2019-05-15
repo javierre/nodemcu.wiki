@@ -38,9 +38,9 @@
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/hcsr04.jpg" alt="HCSR04" width="200" > ](Sensor-de-distancia-HCSR04) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/yl63.JPG" alt="YL63" width="200" > ](Sensor-infrarrojo-de-obstáculos--(YL63)) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sharp.jpg" alt="SHARP" width="200" > ](Sensor-de-distancia-SHARP) |
 
-| [Láser Lidar 2D](láser-lidar) |
+| [Láser Lidar 2D](láser-lidar-2d) |
 |------------- |
-[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lidar.jpg" alt="LIDAR" width="200" > ](láser-lidar) |
+[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lidar.jpg" alt="LIDAR" width="200" > ](láser-lidar-2d) |
 
 ####  * De control:
 
