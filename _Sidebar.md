@@ -27,6 +27,7 @@
   * [Tacómetro](./Tacómetro)
   * [TTGO Camera](./TTGO-Camera)
   * [Wemos D1 Mini](./Wemos-D1-Mini)
+* [Proyectos](./Proyectos)
 * [Robots](./Robots)
 * [WiFi](./WiFi)
 
