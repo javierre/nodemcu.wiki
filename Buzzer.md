@@ -186,4 +186,7 @@ void secondSection()
   delay(350);
 }
 ```
-[Códigos de ejemplo](../tree/master/sensors/buzzer_starwars)
+[Códigos de Starwars](../tree/master/sensors/buzzer_starwars)
+
+# Mario Bros
+[Códigos de Mario Bros](../tree/master/sensors/buzzer_mariobros)
