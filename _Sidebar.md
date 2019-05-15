@@ -15,6 +15,7 @@
   * [NodeMCU](./NodeMCU)
   * [OLED](./OLED-0.96")
   * [RFID522](./RFID522)
+  * [Sensor barométrico BMP180](./BMP180)
   * [Sensor de distancia HCSR04](./Sensor-de-distancia-HCSR04)
   * [Sensor de distancia SHARP](Sensor-de-distancia-SHARP)
   * [Sensor de temperatura DHT11](./Sensor-de-temperatura-DHT11)
