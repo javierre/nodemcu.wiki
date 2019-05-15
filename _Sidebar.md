@@ -9,6 +9,7 @@
   * [ESP8266 Deauther](./ESP8266-Deauther)
   * [Heltec LoRa](./heltec-lora)
   * [Joystick analógico](./Joystick-analógico)
+  * [LDR Keyes K-018](./LDR-K-018)
   * [Leds RGB WS2811](./WS2811)
   * [Led Superlumínico Keyestudio](./Led-superlumínico-Keyestudio)
   * [NodeMCU](./NodeMCU)
