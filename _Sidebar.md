@@ -19,6 +19,7 @@
   * [Sensor de temperatura DHT11](./Sensor-de-temperatura-DHT11)
   * [Sensor infrarrojo de obstáculos  (YL63)](./Sensor-infrarrojo-de-obstáculos--(YL63))
   * [Servo SG90](./Servo-SG90)
+  * [Tacómetro](./Tacómetro)
   * [TTGO Camera](./TTGO-Camera)
   * [Wemos D1 Mini](./Wemos-D1-Mini)
 * [Robots](./Robots)
