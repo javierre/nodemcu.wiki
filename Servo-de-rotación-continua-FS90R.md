@@ -29,6 +29,7 @@ Ambas se pueden usar para controlar un servo de rotación continua, aunque si us
 
 
 
+
 ```
 #include <Servo.h>
 Servo servo1;
