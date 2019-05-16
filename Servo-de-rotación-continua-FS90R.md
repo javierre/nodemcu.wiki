@@ -11,11 +11,17 @@ servo.writeMicroseconds() allows a maximum of 1000 servo positions (1000->2000)<
 
 Ambas se pueden usar para controlar un servo de rotación continua, aunque si usamos <b>writeMicroseconds</b> tenemos mayor nivel de precisión a la hora de establecer la velocidad del motor. Para ello debemos saber que las velocidades varían entre writeMicroseconds(1000) y writeMicroseconds(2000), siendo 1500 el punto en el que el motor se para y los valores superiores lo hacen girar en sentido antihorario y los inferiores en sentido horario.
 
+
+
+
 | Velocidad | Sentido de giro | Imagen |
 |-----------|-----------|-----------|
 | 1500 | Parado | <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90rstill.png" alt="fs90rantihorario" width="50%" >|
 | >1500 | Antihorario | <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90rantihorario.png" alt="fs90rantihorario" width="50%" >|
-| <1500 | horario |<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90rhorario.png" alt="fs90rhorario" width="50%" > |
+| <1500 | Horario |<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90rhorario.png" alt="fs90rhorario" width="50%" > |
+
+
+
 
 
 ```
