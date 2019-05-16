@@ -22,6 +22,10 @@ Ambas se pueden usar para controlar un servo de rotación continua, aunque si us
 | <1500 | Horario |<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90rhorario.png" alt="fs90rhorario" width="50%" > |
 
 
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofsr90fritzing.png" alt="Wiring" width="50%" >
+</p>
+
 
 
 
