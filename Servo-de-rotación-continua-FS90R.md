@@ -31,17 +31,21 @@ Ambas se pueden usar para controlar un servo de rotación continua, aunque si us
 
 
 ```
+
 #include <Servo.h>
 Servo servo1;
  
 void setup() { 
+  Serial.begin(9600);
   servo1.attach(D6);
   servo1.writeMicroseconds(1500);  // Stop 
 } 
 
 void loop() { 
+  Serial.println("Moving Clockwise");
   servo1.write(1700); //C-Clockwise - Antihorario
   delay(1000);
+    Serial.println("Stop");
   servo1.write(1500); //Stop
   delay(2000);
 } 
