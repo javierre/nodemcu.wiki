@@ -1,7 +1,7 @@
 
 # Monitor Serie
 
-Con el monitor serie podemos comunicar nuestra placa con nuestro ordenador (o nuestro móvil!) mediante un cable usb (en NodeMCU micro-usb).
+Con el monitor serie podemos comunicar nuestra placa con nuestro ordenador (o nuestro móvil o tablet!) mediante un cable usb (en NodeMCU micro-usb).
 
 Si probamos alguno de los códigos de esta wiki, como el de los servo de rotación continua FS90R, vemos que debemos especificar en el código los baudios (velocidad de transmisión de símbolos por segundo) a los que nos queremos comunicar <b>Serial.begin(9600);</b> y especificar la misma velocidad en el monitor serie:
 
