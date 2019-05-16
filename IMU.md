@@ -24,6 +24,11 @@ Para usarlo es necesario instalar las librerías descritas [en este enlace.](htt
 
 Con este sensor podemos calcular la orientación RPY (Roll-Pitch-Yaw) de un robot:
 
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/14889621019002668.jpg" alt="IMU Wiring" width="90%" ></p>
+
+
+
 ```
 #include <Wire.h>
 #include <Adafruit_Sensor.h>
@@ -113,3 +118,13 @@ void loop(void)
   delay(1000);
 }
 ```
+
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rpymonitor1.png" alt="IMU" width="60%" ></p>
+
+
+
+[Códigos para mostrar datos](../tree/master/sensors/10dofimu)<br><br>
+
+[Códigos para mostrar Roll, Pitch, Yaw](../tree/master/sensors/10dofimu_rpy)<br><br>
