@@ -19,7 +19,7 @@ El fabricante nos indica la funcionalidad de algunos pines, que es:
 Para usarlo es necesario instalar las librerías descritas [en este enlace.](https://learn.adafruit.com/adafruit-10-dof-imu-breakout-lsm303-l3gd20-bmp180/software)
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/10dofimuwiring.png" alt="IMU Wiring" width="60%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/10dofimuwiring.png" alt="IMU Wiring" width="90%" ></p>
 
 
 Con este sensor podemos calcular la orientación RPY (Roll-Pitch-Yaw) de un robot:
