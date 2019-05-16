@@ -26,10 +26,10 @@ void loop() {
 ```
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/monitorserie.png" alt="Serial Monitor" width="60%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/monitorserie.png" alt="Serial Monitor" width="90%" ></p>
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/salidamonitorserie.png" alt="Serial Monitor" width="60%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/salidamonitorserie.png" alt="Serial Monitor" width="90%" ></p>
 
 
 
