@@ -23,7 +23,7 @@ Ambas se pueden usar para controlar un servo de rotación continua, aunque si us
 
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofsr90fritzing.png" alt="Wiring" width="50%" >
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofsr90fritzing.png" alt="Wiring" width="90%" >
 </p>
 
 
