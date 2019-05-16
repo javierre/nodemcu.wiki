@@ -3,11 +3,12 @@ Servo de rotación continua FS90R
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/servofs90r.jpg" alt="fs90r" width="50%" ></p>
 
+
 Si consultamos la librería servo, vemos que:
 
-<b>servo.write() allows a maximum of 180 servo positions (0->180)
+<b>servo.write() allows a maximum of 180 servo positions (0->180)</b><br>
 
-servo.writeMicroseconds() allows a maximum of 1000 servo positions (1000->2000)</b>
+<b>servo.writeMicroseconds() allows a maximum of 1000 servo positions (1000->2000)</b>
 
 Ambas se pueden usar para controlar un servo de rotación continua, aunque si usamos <b>writeMicroseconds</b> tenemos mayor nivel de precisión a la hora de establecer la velocidad del motor. Para ello debemos saber que las velocidades varían entre writeMicroseconds(1000) y writeMicroseconds(2000), siendo 1500 el punto en el que el motor se para y los valores superiores lo hacen girar en sentido antihorario y los inferiores en sentido horario.
 
