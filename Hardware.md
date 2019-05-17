@@ -19,9 +19,9 @@
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/accel.jpg" alt="ADXL335" width="200" > ](Acelerómetro-GY-61) | [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/imu.jpg" alt="IMU" width="200" >](imu) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gps.jpg" alt="GPS Neo 6M" width="200" >](GPS-Neo-6M) | 
 
-|[Tacómetro](Tacómetro) |
-|------------- |
-| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|
+|[Tacómetro](Tacómetro) |[Brújula GY-273](Brújula-gy-273) |
+|------------- |------------- |
+| [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachometro.jpg" alt="tacometro" width="200" > ](Tacómetro)|[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/gy-273.png" alt="Brújula-gy-273" width="200" > ](Brújula-gy-273)|
 
 
 ####  * De temperatura y condiciones climatológicas
