@@ -6,6 +6,7 @@
 * [Monitor Serie](./Monitor-Serie)
 * [Hardware](./Hardware)
   * [Acelerómetro-GY-61](./Acelerómetro-GY-61)
+  * [Brújula GY-273](./Brújula-gy-273)
   * [Buzzer o zumbador](./Buzzer)
   * [ESP8266 Deauther](./ESP8266-Deauther)
   * [GPS NEO-6M](./GPS-Neo-6M)
