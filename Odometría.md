@@ -75,9 +75,10 @@ Siendo (x,y) la posición actual del robot.
 
 * Si V<sub>r</sub>=V<sub>l</sub>    R --> ∞  El Robot avanza/retrocede en línea recta. Esto sucede _lógicamente_ cuando ambas ruedas avanzan en el mismo sentido (aunque el sentido de giro sea contrario cuando las miramos de frente).
 
-* Si V<sub>r</sub>=-V<sub>l</sub>   R --> 0 El Robot gira sobre sí mismo. Sucede _lógicamente_ cuando una rueda trata de avanzar y otra de retroceder con la misma velocidad lineal.
+* Si V<sub>r</sub>=-V<sub>l</sub>   R --> 0 El Robot gira sobre _sí mismo_ (<b>realmente sobre el punto central entre las ruedas</b>). Sucede _lógicamente_ cuando una rueda trata de avanzar y otra de retroceder con la misma velocidad lineal.
 
 
-Estas opciones suelen ser las más comunes en robótica diferencial, provocando que el robot se mueva en línea recta o gire sobre sí mismo (aunque con distintas velocidades lineales podría desplazarse en arco).
+
+Estas opciones suelen ser las más comunes en robótica diferencial, provocando que el robot se mueva en línea recta o gire sobre sí mismo (aunque con distintas velocidades lineales podría desplazarse en arco). Existen otras configuraciones que permiten otro tipo de movimientos ([ver otras disposiciones de ruedas aquí](./Locomoción-en-robots-móviles)).
 
 
