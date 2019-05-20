@@ -43,7 +43,15 @@ Si volvemos a comprobar la primera imagen en esta entrada:
 
 El ángulo θ recorrido por ambas ruedas (y por el centro del robot) ha de ser el mismo en un determinado tiempo _t_, para ello:
 
-θ = V<sub>r</sub> * t / R<sub>r</sub> = V<sub>l</sub> * t / R<sub>l</sub>
+θ = V<sub>r</sub> * t / R<sub>r</sub> = V<sub>l</sub> * t / R<sub>l</sub> = V * t / R
+
+Con: 
+
+R<sub>r</sub> = R + L/2
+
+R<sub>l</sub> = R - L/2
 
 
+Despejando obtenemos que:
 
+R = L/2 * (V<sub>r</sub>+V<sub>l</sub>) / (V<sub>r</sub>-V<sub>l</sub>)
