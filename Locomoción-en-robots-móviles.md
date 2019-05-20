@@ -1,5 +1,12 @@
-* [Diferencial Clástico](#diferencial-clásico)
-* [Triciclo](#Triciclo)
+# Tipos de configuraciones de ruedas:
+  * [Diferencial Clástico](#diferencial-clásico)
+  * [Triciclo](#Triciclo)
+  * [Ackerman](#ackerman)
+  * [Skid Steer](#skid-steer)
+  * [Caterpillar u oruga](#caterpillar-u-oruga)
+  * [Síncrono](#síncrono)
+  * [Omnidireccional de 3 ruedas](#omnidireccional-de-3-ruedas)
+  * [Omnidireccional de 4 ruedas](#omnidireccional-de-4-ruedas)
 
 
 # Diferencial Clásico
