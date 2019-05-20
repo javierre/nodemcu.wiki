@@ -73,9 +73,9 @@ Siendo (x,y) la posición actual del robot.
 
 <b>Por lo que: </b>
 
-* Si V<sub>r</sub>=V<sub>l</sub>    R --> ∞  El Robot avanza/retrocede en línea recta. Esto sucede _lógicamente_ cuando ambas ruedas avanzan en el mismo sentido (aunque el sentido de giro sea contrario cuando las miramos de frente).
+* Si V<sub>r</sub>=V<sub>l</sub>,    R --> ∞  El Robot avanza/retrocede en línea recta. Esto sucede _lógicamente_ cuando ambas ruedas avanzan en el mismo sentido (aunque el sentido de giro sea contrario cuando las miramos de frente).
 
-* Si V<sub>r</sub>=-V<sub>l</sub>   R --> 0 El Robot gira sobre _sí mismo_ (<b>realmente sobre el punto central entre las ruedas</b>). Sucede _lógicamente_ cuando una rueda trata de avanzar y otra de retroceder con la misma velocidad lineal.
+* Si V<sub>r</sub>=-V<sub>l</sub>,   R --> 0 El Robot gira sobre _sí mismo_ (<b>realmente sobre el punto central entre las ruedas</b>). Sucede _lógicamente_ cuando una rueda trata de avanzar y otra de retroceder con la misma velocidad lineal.
 
 
 
