@@ -1,9 +1,14 @@
+* [Diferencial Clástico](#diferencial-clásico)
+* [Triciclo](#Triciclo)
+
 
 # Diferencial Clásico
+
+Usa dos motores independientes. Asignando distintas velocidades a cada unoconseguimos el movimiento del robot. [Odometría descrita aquí.](./Odometría)
+
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/differentialodometry.png" alt="Differential odometry" width="30%" ></p><br>
 
-[Odometría descrita aquí.](./Odometría)
 
 
 
