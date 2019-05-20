@@ -3,6 +3,10 @@
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/differentialodometry.png" alt="Differential odometry" width="30%" ></p><br>
 
+[Odometría descrita aquí.](./Odometría)
+
+
+
 
 # Ackerman
 <p align="center">
@@ -13,11 +17,13 @@
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/skidodometry.png" alt="Differential odometry" width="30%" ></p><br>
 
+Mismo planteamiento para la odometría que el robot diferencial ([ver aquí](./Odometría)), pero tomando como distancia entre las ruedas la diagonal máxima entre las ruedas dispuestas. Todas las ruedas en el mismo lateral deben ir con la misma velocidad.
 
-# Caterpillar
+# Caterpillar u oruga
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/caterpillarodometry.png" alt="Differential odometry" width="30%" ></p><br>
 
+Mismo planteamiento para la odometría que el robot diferencial ([ver aquí](./Odometría)), pero tomando como distancia entre las ruedas la diagonal máxima entre las orugas. Se trata de dos únicas ruedas pero con orugas similar a un tanque.
 
 # Triciclo
 <p align="center">
