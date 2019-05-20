@@ -11,3 +11,4 @@ La odometría es ampliamente utilizada en tareas de localización y navegación,
 
 La estimación odométrica es teóricamente sencilla, aunque pueden existir errores debido a las irregularidades del terreno que provoquen deslizamientos en las ruedas y que no se corresponda el movimiento de las mismas con la posición del robot, siendo especialmente significativos dichos errores en los giros. Por este motivo se suelen incluir sensores que estimen estos errores y los corrijan (por ejemplo giróscopos y sensores inerciales [como éste](./imu)).
 
+Como se ve en la imagen superior (para un robot diferencial de dos ruedas), el cálculo de la trayectoria trata de estimar la longitud recorrida por cada rueda. Con esta longitud podemos estimar el CIR-Centro Instantáneo de Rotación y conocer la trayectoria que está siguiendo el robot.
