@@ -35,6 +35,10 @@ W<sub>r</sub> --> Velocidad angular rueda derecha
 
 W<sub>l</sub> --> Velocidad angular rueda izquierda
 
+R<sub>wheel</sub> --> Radio de la rueda
+
+L --> Distancia entre ruedas
+
 
 Si volvemos a comprobar la primera imagen en esta entrada:
 <br>
