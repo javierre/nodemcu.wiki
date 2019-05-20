@@ -27,17 +27,17 @@ V<sub>l</sub>=2π*W<sub>l</sub>*R<sub>wheel</sub>
 
 <b>Donde:</b>
 
-V<sub>r</sub> --> Velocidad lineal rueda derecha
+V<sub>r</sub> → Velocidad lineal rueda derecha
 
-V<sub>l</sub> --> Velocidad lineal rueda izquierda
+V<sub>l</sub> → Velocidad lineal rueda izquierda
 
-W<sub>r</sub> --> Velocidad angular rueda derecha
+W<sub>r</sub> → Velocidad angular rueda derecha
 
-W<sub>l</sub> --> Velocidad angular rueda izquierda
+W<sub>l</sub> → Velocidad angular rueda izquierda
 
-R<sub>wheel</sub> --> Radio de la rueda
+R<sub>wheel</sub> → Radio de la rueda
 
-L --> Distancia entre ruedas
+L → Distancia entre ruedas
 
 
 Si volvemos a comprobar la primera imagen en esta entrada:
@@ -73,9 +73,9 @@ Siendo (x,y) la posición actual del robot.
 
 <b>Por lo que: </b>
 
-* Si V<sub>r</sub>=V<sub>l</sub>,    R --> ∞  El Robot avanza/retrocede en línea recta. Esto sucede _lógicamente_ cuando ambas ruedas avanzan en el mismo sentido (aunque el sentido de giro sea contrario cuando las miramos de frente).
+* Si V<sub>r</sub>=V<sub>l</sub>,    R → ∞  El Robot avanza/retrocede en línea recta. Esto sucede _lógicamente_ cuando ambas ruedas avanzan en el mismo sentido (aunque el sentido de giro sea contrario cuando las miramos de frente).
 
-* Si V<sub>r</sub>=-V<sub>l</sub>,   R --> 0 El Robot gira sobre _sí mismo_ (<b>realmente sobre el punto central entre las ruedas</b>). Sucede _lógicamente_ cuando una rueda trata de avanzar y otra de retroceder con la misma velocidad lineal.
+* Si V<sub>r</sub>=-V<sub>l</sub>,   R → 0 El Robot gira sobre _sí mismo_ (<b>realmente sobre el punto central entre las ruedas</b>). Sucede _lógicamente_ cuando una rueda trata de avanzar y otra de retroceder con la misma velocidad lineal.
 
 
 
