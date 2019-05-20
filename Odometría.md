@@ -35,3 +35,15 @@ W<sub>r</sub> --> Velocidad angular rueda derecha
 
 W<sub>l</sub> --> Velocidad angular rueda izquierda
 
+
+Si volvemos a comprobar la primera imagen en esta entrada:
+<br>
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="40%" ></p><br>
+
+El ángulo θ recorrido por ambas ruedas (y por el centro del robot) ha de ser el mismo en un determinado tiempo _t_, para ello:
+
+θ = V<sub>r</sub> * t / R<sub>r</sub> = V<sub>l</sub> * t / R<sub>l</sub>
+
+
+
