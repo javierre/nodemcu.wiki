@@ -67,6 +67,10 @@ x<sub>c</sub> = x + R * cos(θ)
 
 Siendo (x,y) la posición actual del robot.
 
+<br>
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/CIR2.png" alt="CIR x y" width="40%" ></p><br>
+
 <b>Por lo que: </b>
 
 * Si V<sub>r</sub>=V<sub>l</sub>    R --> ∞  El Robot avanza/retrocede en línea recta. Esto sucede _lógicamente_ cuando ambas ruedas avanzan en el mismo sentido (aunque el sentido de giro sea contrario cuando las miramos de frente).
