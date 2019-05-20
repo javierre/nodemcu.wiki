@@ -69,7 +69,7 @@ Siendo (x,y) la posición actual del robot.
 
 <br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/CIR2.png" alt="CIR x y" width="40%" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/CIR2.png" alt="CIR x y" width="80%" ></p><br>
 
 <b>Por lo que: </b>
 
