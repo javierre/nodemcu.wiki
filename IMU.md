@@ -25,7 +25,7 @@ Para usarlo es necesario instalar las librerías descritas [en este enlace.](htt
 Con este sensor podemos calcular la orientación RPY (Roll-Pitch-Yaw) de un robot:
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/14889621019002668.jpg" alt="IMU Wiring" width="90%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/14889621019002668.jpg" alt="IMU Wiring" width="100%" ></p>
 
 
 
