@@ -47,7 +47,7 @@ Si volvemos a comprobar la primera imagen en esta entrada:
 
 El ángulo θ recorrido por ambas ruedas (y por el centro del robot) ha de ser el mismo en un determinado tiempo _t_, para ello:
 
-θ = V<sub>r</sub> * t / R<sub>r</sub> = V<sub>l</sub> * t / R<sub>l</sub> = V * t / R
+θ = W / t = V<sub>r</sub> * t / R<sub>r</sub> = V<sub>l</sub> * t / R<sub>l</sub> = V * t / R
 
 Con: 
 
@@ -56,6 +56,24 @@ R<sub>r</sub> = R + L/2
 R<sub>l</sub> = R - L/2
 
 
+
 Despejando obtenemos que:
 
-R = L/2 * (V<sub>r</sub>+V<sub>l</sub>) / (V<sub>r</sub>-V<sub>l</sub>)
+<b>R = L/2 * (V<sub>r</sub>+V<sub>l</sub>) / (V<sub>r</sub>-V<sub>l</sub>)</b>
+
+y<sub>c</sub> = y + R * cos(θ)
+
+x<sub>c</sub> = x + R * cos(θ)
+
+Siendo (x,y) la posición actual del robot.
+
+<b>Por lo que: </b>
+
+* Si V<sub>r</sub>=V<sub>l</sub>    R --> ∞  El Robot avanza/retrocede en línea recta. Esto sucede _lógicamente_ cuando ambas ruedas avanzan en el mismo sentido (aunque el sentido de giro sea contrario cuando las miramos de frente).
+
+* Si V<sub>r</sub>=-V<sub>l</sub>   R --> 0 El Robot gira sobre sí mismo. Sucede _lógicamente_ cuando una rueda trata de avanzar y otra de retroceder con la misma velocidad lineal.
+
+
+Estas opciones suelen ser las más comunes en robótica diferencial, provocando que el robot se mueva en línea recta o gire sobre sí mismo (aunque con distintas velocidades lineales podría desplazarse en arco).
+
+
