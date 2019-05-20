@@ -7,8 +7,17 @@
 
 
 
+# Triciclo
+
+Disponde de una rueda delantera direccional y dos ruedas motrices traseras síncronas.
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tricicleodometry.png" alt="Differential odometry" width="30%" ></p><br>
+
+
 
 # Ackerman
+
+Similar al triciclo, pero con dos ruedas directrices.
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/ackermanodometry.png" alt="Differential odometry" width="30%" ></p><br>
 
@@ -25,23 +34,29 @@ Mismo planteamiento para la odometría que el robot diferencial ([ver aquí](./O
 
 Mismo planteamiento para la odometría que el robot diferencial ([ver aquí](./Odometría)), pero tomando como distancia entre las ruedas la diagonal máxima entre las orugas. Se trata de dos únicas ruedas pero con orugas similar a un tanque.
 
-# Triciclo
-<p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tricicleodometry.png" alt="Differential odometry" width="30%" ></p><br>
 
 
 # Síncrono
+Las dos ruedas motrices ejercen a la vez de directrices.
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/sincronousodometry.png" alt="Differential odometry" width="30%" ></p><br>
 
 
 # Omnidireccional de 3 ruedas
+
+Usa ruedas omnidireccionales o suecas.
+
+| Rodillos rectos | Rodillos inclinados|
+|------------------|------------------|
+|<p align="center"><img align="center" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOJLAgPiKOUKvla7Ukl8pdz8zgaINOk9UuS2YswEXgsZ1NDlb" alt="Omni wheel" width="200" ></p>|<p align="center"><img align="center" src="https://ae01.alicdn.com/kf/HTB1hUQgb2uSBuNkHFqDq6xfhVXad.jpg_q50.jpg" alt="Omni wheel" width="200" ></p>|
+
+
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/omniwheelodometry3.png" alt="Differential odometry" width="30%" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/omniwheelodometry3.png" alt="Omni wheel robot" width="30%" ></p><br>
 
 
 # Omnidireccional de 4 ruedas
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/omniwheelodometry4.png" alt="Differential odometry" width="30%" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/omniwheelodometry4.png" alt="Omni wheel robot" width="30%" ></p><br>
 
 
