@@ -25,7 +25,8 @@ V<sub>l</sub>=2π*W<sub>l</sub>*R<sub>wheel</sub>
 
 
 
-Donde:
+<b>Donde:</b>
+
 V<sub>r</sub> --> Velocidad lineal rueda derecha
 
 V<sub>l</sub> --> Velocidad lineal rueda izquierda
