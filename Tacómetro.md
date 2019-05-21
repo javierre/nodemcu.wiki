@@ -6,7 +6,7 @@ TBD
 
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachowiring.png" alt="Tacho wiring" width="40%" > </p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/tachowiring.png" alt="Tacho wiring" width="90%" > </p>
 
 
 ```
