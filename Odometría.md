@@ -27,13 +27,19 @@ V<sub>l</sub>=2π*W<sub>l</sub>*R<sub>wheel</sub>
 
 <b>Donde:</b>
 
+V → Velocidad lineal del robot
+
 V<sub>r</sub> → Velocidad lineal rueda derecha
 
 V<sub>l</sub> → Velocidad lineal rueda izquierda
 
+W → Velocidad angular del robot
+
 W<sub>r</sub> → Velocidad angular rueda derecha
 
 W<sub>l</sub> → Velocidad angular rueda izquierda
+
+R → Radio de giro del robot
 
 R<sub>wheel</sub> → Radio de la rueda
 
