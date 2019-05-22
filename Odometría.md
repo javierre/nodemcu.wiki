@@ -4,7 +4,7 @@ La odometría es la estimación de la posición de un robot móvil usando para e
 
 <br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="40%" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="50%" ></p><br>
 
 
 La odometría es ampliamente utilizada en tareas de localización y navegación, dada la importancia de conocer dónde se encuentra el robot en un determinado instante de tiempo. Si un robot realiza simultáneamente tareas de localización y mapeo (generación de un mapa), estaríamos hablando de <b>SLAM</b> o _Simultaneous Localization And Mapping_ ([ver más](http://web.eecs.utk.edu/~leparker/Courses/CS594-fall08/Lectures/Nov-13-Localization-Mapping-I.pdf)).
@@ -43,7 +43,7 @@ L → Distancia entre ruedas
 Si volvemos a comprobar la primera imagen en esta entrada:
 <br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="40%" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="50%" ></p><br>
 
 El ángulo θ recorrido por ambas ruedas (y por el centro del robot) ha de ser el mismo en un determinado tiempo _t_, para ello:
 
