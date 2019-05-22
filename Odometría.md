@@ -81,4 +81,6 @@ Siendo (x,y) la posición actual del robot.
 
 Estas opciones suelen ser las más comunes en robótica diferencial, provocando que el robot se mueva en línea recta o gire sobre sí mismo (aunque con distintas velocidades lineales podría desplazarse en arco). Existen otras configuraciones que permiten otro tipo de movimientos ([ver otras disposiciones de ruedas aquí](./Locomoción-en-robots-móviles)).
 
+Normalmente es difícil estimar las velocidades lineales del robot, por lo que se hace uso de [tacómetros o encoders](./tacómetro) para estimar cuánto está avanzando cada rueda (o incluso para calibrarlas y establecer una relación software entre velocidad estimada y velocidad real).
+
 
