@@ -71,4 +71,6 @@ Usa ruedas omnidireccionales o suecas.
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/omniwheelodometry4.png" alt="Omni wheel robot" width="30%" ></p><br>
 
+[Ejemplo de control](../tree/master/omniRobot)
+
 
