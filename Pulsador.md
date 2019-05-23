@@ -2,12 +2,12 @@
 
 En función del fabricante podemos encontrar distintas configuraciones para los pines:
 
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/pushbuttons.png" alt="Pulsador" width="40%" > </p>
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/pushbuttons.png" alt="Pulsador" width="60%" > </p>
 
 
 Si tomamos el modelo KY-004:
 
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcubutton.png" alt="Pulsador" width="40%" > </p>
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcubutton.png" alt="Pulsador" width="90%" > </p>
 
 ```
 #define ButtonP D8
