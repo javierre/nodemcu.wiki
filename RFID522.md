@@ -35,7 +35,7 @@ Pines:
 
 Como con cualquier sensor, debemos conocer el uso de cada uno de sus pines y respetar la polaridad de la alimentación:<br><br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidpinoutnodemcu.png" alt="NODEMCU pinout" width="" >
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidpinoutnodemcu.png" alt="NODEMCU RFID pinout" width="" >
 </p>
 <!--
 Las funciones que usamos para leer la humedad son <b>float h = dht.readHumidity();</b> y para la temperatura en ºC es <b>float t = dht.readTemperature();</b>. Ambos valores son decimales y por eso debemos usar <b>float</b>. En los códigos que usemos, habrá que especificar el pin de la placa en el que está conectado el pin de datos del sensor. En la imagen anterior se trata del pin D5 y así aparece en el siguiente código:-->
@@ -172,4 +172,12 @@ Es posible que el programa nos de un error si no tenemos instalada la librería 
 <br>
 
 
-[Códigos de ejemplo](../tree/master/sensors/rfidRC522_reader)<br><br>
+[Códigos de ejemplo para NodeMCU](../tree/master/sensors/rfidRC522_reader)<br><br>
+
+También podemos usar Wemos para leer nuestras tarjetas: 
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/RFID_wemosfritzing.png" alt="Wemos RFID " width="" >
+</p>
+
+[Códigos de ejemplo para wemos](../tree/master/sensors/rfid_wemos)<br><br>
