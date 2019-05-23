@@ -4,7 +4,7 @@ La odometría es la estimación de la posición de un robot móvil usando para e
 
 <br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="40%" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="50%" ></p><br>
 
 
 La odometría es ampliamente utilizada en tareas de localización y navegación, dada la importancia de conocer dónde se encuentra el robot en un determinado instante de tiempo. Si un robot realiza simultáneamente tareas de localización y mapeo (generación de un mapa), estaríamos hablando de <b>SLAM</b> o _Simultaneous Localization And Mapping_ ([ver más](http://web.eecs.utk.edu/~leparker/Courses/CS594-fall08/Lectures/Nov-13-Localization-Mapping-I.pdf)).
@@ -27,13 +27,19 @@ V<sub>l</sub>=2π*W<sub>l</sub>*R<sub>wheel</sub>
 
 <b>Donde:</b>
 
+V → Velocidad lineal del robot
+
 V<sub>r</sub> → Velocidad lineal rueda derecha
 
 V<sub>l</sub> → Velocidad lineal rueda izquierda
 
+W → Velocidad angular del robot
+
 W<sub>r</sub> → Velocidad angular rueda derecha
 
 W<sub>l</sub> → Velocidad angular rueda izquierda
+
+R → Radio de giro del robot
 
 R<sub>wheel</sub> → Radio de la rueda
 
@@ -43,7 +49,7 @@ L → Distancia entre ruedas
 Si volvemos a comprobar la primera imagen en esta entrada:
 <br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="40%" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/cirodometry.png" alt="CIR" width="50%" ></p><br>
 
 El ángulo θ recorrido por ambas ruedas (y por el centro del robot) ha de ser el mismo en un determinado tiempo _t_, para ello:
 
@@ -80,5 +86,7 @@ Siendo (x,y) la posición actual del robot.
 
 
 Estas opciones suelen ser las más comunes en robótica diferencial, provocando que el robot se mueva en línea recta o gire sobre sí mismo (aunque con distintas velocidades lineales podría desplazarse en arco). Existen otras configuraciones que permiten otro tipo de movimientos ([ver otras disposiciones de ruedas aquí](./Locomoción-en-robots-móviles)).
+
+Normalmente es difícil estimar las velocidades lineales del robot, por lo que se hace uso de [tacómetros o encoders](./tacómetro) para estimar cuánto está avanzando cada rueda (o incluso para calibrarlas y establecer una relación software entre velocidad estimada y velocidad real).
 
 
