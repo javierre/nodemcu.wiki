@@ -60,7 +60,7 @@ Usa ruedas omnidireccionales o suecas.
 
 | Rodillos rectos | Rodillos inclinados|
 |------------------|------------------|
-|<p align="center"><img align="center" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOJLAgPiKOUKvla7Ukl8pdz8zgaINOk9UuS2YswEXgsZ1NDlb" alt="Omni wheel" width="200" ></p>|<p align="center"><img align="center" src="https://ae01.alicdn.com/kf/HTB1hUQgb2uSBuNkHFqDq6xfhVXad.jpg_q50.jpg" alt="Omni wheel" width="200" ></p>|
+|<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/omniwheel1.jpg" alt="Omni wheel" width="200" ></p>|<p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/omniwheel2.jpg" alt="Omni wheel" width="200" ></p>|
 
 
 <p align="center">
@@ -70,5 +70,7 @@ Usa ruedas omnidireccionales o suecas.
 # Omnidireccional de 4 ruedas
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/omniwheelodometry4.png" alt="Omni wheel robot" width="30%" ></p><br>
+
+[Ejemplo de control](../tree/master/omniRobot)
 
 
