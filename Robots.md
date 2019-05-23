@@ -27,3 +27,12 @@ Usa 2 <b>[servos de rotación continua](./Servo-de-rotación-continua-FS90R)</b>
 
 Usa 2 <b>[motores de Lego NXT](./Motor-lego-nxt)</b><br>.
 (To Be Done)
+
+
+
+# Big 4WD Rover
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/bigrover.png" alt="Big Rover" width="600" ></p>
+<br><br>
+(To Be Done)
