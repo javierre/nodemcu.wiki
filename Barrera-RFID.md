@@ -7,7 +7,7 @@ Para este proyecto tendremos por un lado un NodeMCU conectado a un servo y a un 
 
 <br><br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidbuttonsnodemcu.png" alt="NODEMCU RFID pinout" width="" >
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidbuttonsnodemculeds.png" alt="NODEMCU RFID pinout" width="" >
 </p>
 
 
