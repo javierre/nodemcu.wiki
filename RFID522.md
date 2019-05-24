@@ -1,8 +1,12 @@
 
 # Lector RFID<br><br>
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID 522" width="40%" ></p><br>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID 522" width="45%" ></p><br>
 
+Funciona mediante tarjetas, llaveros y pegatinas RFID:
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/llaverorfid.jpg" alt="RFID 522" width="40%" ><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidsticker.jpg" alt="RFID 522" width="40%" ></p>
 
 El lector presenta las siguientes características:<br>
 
