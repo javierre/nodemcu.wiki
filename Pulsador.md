@@ -1,3 +1,7 @@
+# Botón-pulsador
+
+Este botón-pulsador se puede conectar directamente a la placa sin necesidad de resistencias adicionales, ya que la tiene incorporada en su propia placa.
+
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/pulsador.png" alt="Pulsador" width="40%" > </p>
 
 En función del fabricante podemos encontrar distintas configuraciones para los pines:
