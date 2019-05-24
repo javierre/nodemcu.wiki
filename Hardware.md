@@ -44,7 +44,7 @@
 
 ####  * De control:
 
-|[Joystick analógico](Joystick-analógico) |[RFID RC522](rfid522) |[Pulsador](pulsador) |
+|[Joystick analógico](Joystick-analógico) |[RFID RC522](rfid522) |[Botón-pulsador](pulsador) |
 |------------- |------------- |------------- |
 |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/joystickanalogico.jpg" alt="Joystick" width="200" >](Joystick-analógico) |  [<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/rfidrc522.jpg" alt="RFID RC522" width="200" > ](rfid522) |[<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/pulsador.png" alt="Pulsador" width="200" > ](pulsador) |
 
