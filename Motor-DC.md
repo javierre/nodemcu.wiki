@@ -1,6 +1,7 @@
+# Uso de Motores DC
 
-[Mediante la Motor Shield](#mediante-la-motor-shield)
-[Mediante el Puente doble H L298N](#mediante-la-motor-shield)
+* [Mediante la Motor Shield](#mediante-la-motor-shield)
+* [Mediante el Puente doble H L298N](#mediante-el-puente-doble-h-l298n)
 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorcontinua.jpg" alt="dcmotor" width="400" ></p>
