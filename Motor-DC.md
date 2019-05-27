@@ -1,4 +1,4 @@
-TBD
+
 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motorcontinua.jpg" alt="dcmotor" width="400" ></p>
