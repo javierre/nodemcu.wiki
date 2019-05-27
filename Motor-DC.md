@@ -9,6 +9,8 @@ La placa Motor Shield de NodeMCU permite conectar motores de corriente continua 
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motordcwiring.png" alt="Motor DC" width="80%" > 
 
 
+El siguiente código nos permite probar el funcionamiento de los motores. Para ello consideramos que el motor izquierdo está conectado en Motor A y el derecho en Motor B (ver imagen superior). En función de si conectamos correctamente las bornas de cada motor (A+/A- y B+/B-), dicho motor irá hacia delante cuando realmente así lo deseamos. Si un motor gira en sentido contrario al deseado se puede modificar el código o intercambiar los cables conectados en los terminales azules de la placa. En el código **forwardspeed** y **turnspeed** fijan las velocidades lineal y de giro respectivamente (aunque se fijan las mismas velocidades para ambos motores pudiendo fijar por software velocidades distintas con **analogWrite(RightMotorSpeed, forwardspeed);** y **analogWrite(LeftMotorSpeed, forwardspeed);**).<br><br>
+
 ```
 #include <Arduino.h>
 
@@ -31,13 +33,13 @@ La placa Motor Shield de NodeMCU permite conectar motores de corriente continua 
 
 
 
-#define RightMotorSpeed 5 // POWERA
-#define RightMotorDir 0   // DIRA
-#define LeftMotorSpeed 4  // POWERB
-#define LeftMotorDir 2    // DIRB
+#define RightMotorSpeed 4 // POWERB
+#define RightMotorDir 2   // DIRB
+#define LeftMotorSpeed 5  // POWERA
+#define LeftMotorDir 0    // DIRA
 
-#define turnspeed  500 //0--> 1024
-#define forwardspeed 500 //0 --> 1024
+#define turnspeed  800 //0--> 1024
+#define forwardspeed 800 //0 --> 1024
 
 
 void halt()
@@ -54,7 +56,7 @@ void forward()
  digitalWrite(RightMotorDir, LOW);
  digitalWrite(LeftMotorDir, HIGH);
  analogWrite(RightMotorSpeed, forwardspeed);
- analogWrite(LeftMotorSpeed, forwardspeed+100);
+ analogWrite(LeftMotorSpeed, forwardspeed);
 }
 
 void reverse()
@@ -63,7 +65,7 @@ void reverse()
  digitalWrite(RightMotorDir, HIGH);
  digitalWrite(LeftMotorDir, LOW);
  analogWrite(RightMotorSpeed, forwardspeed);
- analogWrite(LeftMotorSpeed, forwardspeed+100);
+ analogWrite(LeftMotorSpeed, forwardspeed);
 }
 
 void right()
@@ -72,7 +74,7 @@ void right()
  digitalWrite(RightMotorDir, HIGH);
  digitalWrite(LeftMotorDir, HIGH);
  analogWrite(RightMotorSpeed, turnspeed);
- analogWrite(LeftMotorSpeed, turnspeed+100);
+ analogWrite(LeftMotorSpeed, turnspeed);
 }
 
 void left()
@@ -81,7 +83,7 @@ void left()
  digitalWrite(RightMotorDir, LOW);
  digitalWrite(LeftMotorDir, LOW);
  analogWrite(RightMotorSpeed, turnspeed);
- analogWrite(LeftMotorSpeed, turnspeed+100);
+ analogWrite(LeftMotorSpeed, turnspeed);
 }
 
 
@@ -101,7 +103,8 @@ void setup() {
 void loop() {
  
     forward();
- 
+    //right();
+    //left();
+    //reverse();
 }
-
 ```
