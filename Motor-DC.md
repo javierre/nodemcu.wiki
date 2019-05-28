@@ -118,3 +118,6 @@ void loop() {
 
 
 ## Mediante el Puente doble H L298N
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/L298N.jpg" alt="L298N" width="80%" ></p>
