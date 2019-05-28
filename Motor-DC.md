@@ -126,4 +126,4 @@ void loop() {
 
 
 <p align="center">
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcul298nwiring.png" alt="L298N Wiring" width="80%" ></p>
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/nodemcul298nwiring.png" alt="L298N Wiring" width="110%" ></p>
