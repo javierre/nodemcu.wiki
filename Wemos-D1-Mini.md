@@ -17,7 +17,10 @@ Si comprobamos las indicaciones que da el fabricante, vemos que:
 |Peso|	3g|
 
 
+<br>
+
 Y los pines tienen las siguientes funciones:
+<br>
 
 |Pin	|Function	|ESP-8266 Pin|
 |-------|---------|---------|
@@ -34,6 +37,6 @@ Y los pines tienen las siguientes funciones:
 |D7	|IO, MOSI	|GPIO13|
 |D8	|IO, 10k Pull-down, SS	|GPIO15|
 |G	|Ground	|GND|
-|5V	|5V	|-v
-|3V3	v3.3V	|3.3V|
+|5V	|5V	|-|
+|3V3	|v3.3V	|3.3V|
 |RST	|Reset	|RST|
