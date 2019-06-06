@@ -40,3 +40,6 @@ Y los pines tienen las siguientes funciones:
 |5V	|5V	|-|
 |3V3	|3.3V	|3.3V|
 |RST	|Reset	|RST|
+
+
+Para su instalación, podemos seguir los mismos pasos que en [NodeMCU](NodeMCU).
