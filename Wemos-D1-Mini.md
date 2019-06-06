@@ -42,4 +42,4 @@ Y los pines tienen las siguientes funciones:
 |RST	|Reset	|RST|
 
 
-Para su instalación, podemos seguir los mismos pasos que en [NodeMCU](NodeMCU).
+Para su instalación, podemos seguir los mismos pasos que en [NodeMCU](Help).
