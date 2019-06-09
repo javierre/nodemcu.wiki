@@ -34,10 +34,13 @@
   * [TTGO Camera](./TTGO-Camera)
   * [Wemos D1 Mini](./Wemos-D1-Mini)
 * [Proyectos](./Proyectos)
+  * [Barrera con botón](./barrera-con-botón)
   * [Barrera RFID](./barrera-rfid)
+  * [Robot WiFi](./robot-wifi)
 * [Robots](./Robots)
   * [Locomoción en robots móviles](./Locomoción-en-robots-móviles)
   * [Odometría](./Odometría)
+  * [Robot WiFi](./robot-wifi)
 * [WiFi](./WiFi)
 
 
