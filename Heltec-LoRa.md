@@ -5,6 +5,12 @@ TBD
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/loraheltecpinout.png" alt="Lora Heltec Pinout" width="120%" ></p>
 
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-topologies.png" alt="Lora Topologies" width="90%" ></p>
+
+
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-wi-fi-bluetooth.png" alt="Lora Comparison" width="90%" ></p>
+
 
 Lora DHT11 Sender
 
