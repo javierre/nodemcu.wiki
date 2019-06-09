@@ -32,7 +32,7 @@ Así, podríamos tener capacidad de leer sensores a más distancia que la que pe
 Para usar LoRa en Arduino IDE es necesario installar la librería correspondiente:<br>
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/install-lora-library.png" alt="Lora Library" width="90%" ></p>
 
-<br>
+<br><br>
 
 Algunos proyectos:
 
