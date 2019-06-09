@@ -1,5 +1,10 @@
 TBD
 
+# Heltec LoRa
+
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/loraheltecpinout.png" alt="Lora Heltec Pinout" width="60%" ></p>
+
 
 Lora DHT11 Sender
 
