@@ -20,6 +20,6 @@ En el caso del modelo LIDAR-053 EAI YDLIDAR X4, las características son:
 
 <br><br>
 
-
+Los puntos detectados por el Lidar son proporcionados como una cadena de valores, que se pueden pintar y obtener en 3D:
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lidarfrog.png" alt="LIDAR" width="90%" > </p>
