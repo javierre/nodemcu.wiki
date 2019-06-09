@@ -34,6 +34,14 @@ Para usar LoRa en Arduino IDE es necesario installar la librería correspondient
 
 <br>
 
+Algunos proyectos:
+
+  * [GPS -LoRa- Tracker](./GPS--LoRa--Tracker) 
+  * [Temperature -LoRa- Tracker](./Temperature--LoRa--Tracker) 
+
+<br><br><br>
+
+
 Lora DHT11 Sender
 
 ```
