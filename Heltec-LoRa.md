@@ -2,6 +2,11 @@ TBD
 
 # Heltec LoRa
 
+
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/helteclora.jpg" alt="heltec-lora" width="50%" > 
+
+<br><br>
+
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/loraheltecpinout.png" alt="Lora Heltec Pinout" width="120%" ></p>
 
