@@ -17,6 +17,16 @@ Además, tiene mayor alcance que WiFi o Bluetooth, por lo que algunos fabricante
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-wi-fi-bluetooth.png" alt="Lora Comparison" width="90%" ></p>
 
 
+
+
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-iot-example.png" alt="Lora Example" width="90%" ></p>
+
+
+
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/install-lora-library.png" alt="Lora Library" width="90%" ></p>
+
+<br>
+
 Lora DHT11 Sender
 
 ```
