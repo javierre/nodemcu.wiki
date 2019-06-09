@@ -7,11 +7,13 @@ TBD
 
 
 Lora permite conectar los dispositivos en varias topologías: punto a punto y en estrella (un nodo hace de gateway).
+
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-topologies.png" alt="Lora Topologies" width="90%" ></p>
 
-
+<br>
 Además, tiene mayor alcance que WiFi o Bluetooth, por lo que algunos fabricantes incorporan alguna de estas otras redes para dar cobertura a otros sensores que no tienen LoRa.
+
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-wi-fi-bluetooth.png" alt="Lora Comparison" width="90%" ></p>
 
 
