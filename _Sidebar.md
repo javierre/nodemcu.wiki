@@ -39,10 +39,12 @@
   * [GPS -LoRa- Tracker](./GPS--LoRa--Tracker) 
   * [Temperature -LoRa- Tracker](./Temperature--LoRa--Tracker) 
   * [Robot WiFi](./robot-wifi)
+  * [Robot WiFi (con servos)](./robot-wifi-servos)
 * [Robots](./Robots)
   * [Locomoción en robots móviles](./Locomoción-en-robots-móviles)
   * [Odometría](./Odometría)
   * [Robot WiFi](./robot-wifi)
+  * [Robot WiFi (con servos)](./robot-wifi-servos)
 * [WiFi](./WiFi)
 
 
