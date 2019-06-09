@@ -12,17 +12,19 @@ Lora permite conectar los dispositivos en varias topologías: punto a punto y en
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-topologies.png" alt="Lora Topologies" width="90%" ></p>
 
 <br>
+
 Además, tiene mayor alcance que WiFi o Bluetooth, por lo que algunos fabricantes incorporan alguna de estas otras redes para dar cobertura a otros sensores que no tienen LoRa.
 
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-wi-fi-bluetooth.png" alt="Lora Comparison" width="90%" ></p>
 
-
-
+<br>
+Así, podríamos tener capacidad de leer sensores a más distancia que la que permiten los protocolos WiFi o Bluetooth, [como se ve en este link.](https://randomnerdtutorials.com/esp32-lora-rfm95-transceiver-arduino-ide/)
 
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/lora-iot-example.png" alt="Lora Example" width="90%" ></p>
 
 
-
+<br>
+Para usar LoRa en Arduino IDE es necesario installar la librería correspondiente:<br>
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/install-lora-library.png" alt="Lora Library" width="90%" ></p>
 
 <br>
