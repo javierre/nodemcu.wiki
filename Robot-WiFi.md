@@ -1,5 +1,7 @@
 TBD
 
+Versión con motores DC
+
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motordcwiring.png" alt="Motor DC" width="80%" > </p>
 
