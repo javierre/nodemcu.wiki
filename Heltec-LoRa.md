@@ -2,8 +2,8 @@ TBD
 
 # Heltec LoRa
 
-
-<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/helteclora.jpg" alt="heltec-lora" width="50%" > 
+<p align="center">
+<img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/helteclora.jpg" alt="heltec-lora" width="50%" > </p>
 
 <br><br>
 
