@@ -36,6 +36,7 @@
 * [Proyectos](./Proyectos)
   * [Barrera con botón](./barrera-con-botón)
   * [Barrera RFID](./barrera-rfid)
+  * [GPS Tracker](./gps-tracker) 
   * [Robot WiFi](./robot-wifi)
 * [Robots](./Robots)
   * [Locomoción en robots móviles](./Locomoción-en-robots-móviles)
