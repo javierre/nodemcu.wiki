@@ -1,6 +1,6 @@
 TBD
 
-Versión con motores DC
+Versión con motores DC. Nótese que los motores se ponen "enfrentados", por lo que los sentidos de giro son contrarios cuando el robot se desplaza en línea recta.
 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motordcwiring.png" alt="Motor DC" width="80%" > </p>
