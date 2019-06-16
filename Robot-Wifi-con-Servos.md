@@ -1,6 +1,6 @@
 TBD
 
-Versión con Servos de Rotación continua.
+Versión con Servos de Rotación continua. Nótese que los motores se ponen "enfrentados", por lo que los sentidos de giro son contrarios cuando el robot se desplaza en línea recta.
 
 <p align="center">
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/robotservos.png" alt="Motor DC" width="80%" > </p>
