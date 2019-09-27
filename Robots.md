@@ -36,3 +36,10 @@ Usa 2 <b>[motores de Lego NXT](./Motor-lego-nxt)</b><br>.
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/bigrover.png" alt="Big Rover" width="600" ></p>
 <br><br>
 (To Be Done)
+
+
+# Locomoción en Robots Móviles
+
+<p align="center">
+<b>Las diferentes configuraciones usan distintos tipos de [locomoción en robots móviles](./Locomoción-en-robots-móviles)</b>
+</p>
