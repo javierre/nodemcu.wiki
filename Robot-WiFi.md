@@ -6,6 +6,8 @@ Versión con motores DC. Nótese que los motores se ponen "enfrentados", por lo 
 <img align="center" src="https://raw.githubusercontent.com/wiki/javierre/nodemcu/motordcwiring.png" alt="Motor DC" width="80%" > </p>
 
 
+Para testearlo es necesario conectarse a la WiFi del robot (ssid "NodeMCU-ESP8266", password 12345678) y entrar en la IP 192.168.4.1
+
 ```
 
 /*
