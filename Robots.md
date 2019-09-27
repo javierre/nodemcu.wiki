@@ -40,6 +40,10 @@ Usa 2 <b>[motores de Lego NXT](./Motor-lego-nxt)</b><br>.
 
 # Locomoción en Robots Móviles
 
+
 <p align="center">
+
+
 <b>Las diferentes configuraciones usan distintos tipos de [locomoción en robots móviles](./Locomoción-en-robots-móviles)</b>
+
 </p>
